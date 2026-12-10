@@ -2,7 +2,7 @@
 <html lang="uk" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-2tGjVCSjI6pNleuoUzVjdU+qwTGeqlJSiDLm5yt7iPw='; style-src 'sha256-R6/FZ1JL32zlAHo86+XyuSGD8vRGAMjpc0a6hdtnkIk='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-sbf3fBsPUuUsaUs7P8W6EdLfgo+0BXHDD30yxy+v0uw='; style-src 'sha256-R6/FZ1JL32zlAHo86+XyuSGD8vRGAMjpc0a6hdtnkIk='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wake Up Woman&nbsp;— жіночий ретрит на&nbsp;Шрі-Ланці, січень 2027</title>
@@ -937,6 +937,7 @@ html:not(.opened) .h5 .pin{cursor:pointer}
     try {
       const data = Object.fromEntries(new FormData(form)), q = new URLSearchParams(location.search);
       data.src = [q.get('utm_source'), q.get('utm_medium')].filter(Boolean).join(' / ') || (document.referrer ? new URL(document.referrer).hostname : '');
+      data.a = B;
       if (document.documentElement.lang !== 'uk') data.src = ('🇬🇧 EN site — reply in English' + (data.src ? ' · ' + data.src : '')).slice(0, 60);
       const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
       if (!r.ok) throw new Error(r.status);
@@ -949,6 +950,31 @@ html:not(.opened) .h5 .pin{cursor:pointer}
       sentEl.textContent = 'Не вдалося надіслати заявку. Спробуйте ще раз або напишіть нам напряму — ' + IG;
     }
   });
+
+  const B = (() => {
+    const q = new URLSearchParams(location.search);
+    const r = document.referrer ? new URL(document.referrer).hostname : '';
+    let b = null;
+    try { b = JSON.parse(sessionStorage.getItem('wuw-src')); } catch (e) {}
+    if (!b || q.get('utm_source') || q.has('gclid') || (r && r !== location.hostname)) {
+      b = { s: q.get('utm_source') || '', m: q.get('utm_medium') || '', c: q.get('utm_campaign') || '', g: q.has('gclid') ? 1 : 0, r: r === location.hostname ? '' : r };
+      try { sessionStorage.setItem('wuw-src', JSON.stringify(b)); } catch (e) {}
+    }
+    return { ...b, l: d.lang === 'uk' ? 'uk' : 'en' };
+  })();
+  let mine = false;
+  try { if (new URLSearchParams(location.search).has('me')) localStorage.setItem('wuw-me', '1'); mine = !!localStorage.getItem('wuw-me'); } catch (e) {}
+  const ping = (t, x) => {
+    if (!ENDPOINT || mine) return;
+    const u = ENDPOINT.replace(/apply$/, 'e'), body = JSON.stringify({ ...B, t, x });
+    try { if (!(navigator.sendBeacon && navigator.sendBeacon(u, body))) fetch(u, { method: 'POST', body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+  };
+  ping('v');
+  const once = new Set(), one = t => { if (!once.has(t)) { once.add(t); ping(t); } };
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) one('p'); }), { threshold: .25 }).observe(document.getElementById('tsina'));
+  form.addEventListener('focusin', () => one('f'));
+  document.querySelectorAll('.tg a').forEach((a, i) => a.addEventListener('click', () => ping('t', i ? 'polina' : 'alina')));
+  document.querySelectorAll('.faq details').forEach(el => el.addEventListener('toggle', () => { if (el.open) ping('q', el.querySelector('summary').textContent.trim().slice(0, 80)); }));
 
   let ritual = () => {};
   const lastP = { reset() {} };
