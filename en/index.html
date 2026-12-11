@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-r0fJXeMHa/KAtjUfOW1Slhu2Hz7Bj8CNCLXLHcfmZMU='; style-src 'sha256-WVS6JHhp6R5E+7FlVX2/qzI0c1q3v3hmZ4G8SlrpSZk='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-RWf/39vYeBhU0BlJZ83ifmuqNIc2En5ZfvUAbYbxoYc='; style-src 'sha256-EMvUie8bpAE3RrBl7nKQ+IfaHrkKZV5rh/tNAhDJv8A='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wake Up Woman&nbsp;— a women’s retreat in Sri Lanka, January 2027</title>
@@ -191,7 +191,6 @@ img,video,svg,canvas{display:block}
 .why .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .why .h2{grid-column:1/10;font:var(--t-display);letter-spacing:var(--t-display-ls)}
 .why .lead{grid-column:7/13;margin-top:clamp(36px,5vw,64px)}
-.who .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .who .h2{grid-column:1/9}
 .who .lead.a{grid-column:7/13;margin-top:32px}
 .trio{grid-column:1/-1;margin:clamp(48px,6vw,88px) 0 0}
@@ -207,7 +206,6 @@ img,video,svg,canvas{display:block}
 .window cite{display:block;margin-top:28px;font-style:normal;color:var(--ink)}
 .hin{display:contents}
 .nw{white-space:nowrap}
-.hosts .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .hosts .h2{grid-column:1/9}
 .hosts .lead{grid-column:7/13;margin:32px 0 clamp(48px,6vw,80px)}
 .host{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(16px,2.4vw,32px);border-top:1px solid var(--line-2);padding:clamp(24px,3vw,36px) 0}
@@ -234,7 +232,6 @@ img,video,svg,canvas{display:block}
 .asks ul{columns:2;column-gap:clamp(16px,2.4vw,32px);border-top:1px solid var(--line-2);padding-top:clamp(28px,3vw,40px)}
 .asks li{break-inside:avoid;font:var(--t-h3);letter-spacing:var(--t-h3-ls);margin-bottom:.55em;text-wrap:balance}
 .asks li:nth-child(even){color:var(--ink-2)}
-.prog .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .prog .h2{grid-column:1/7}
 .prog .lead{grid-column:7/13;align-self:end}
 .rhythm{grid-column:1/-1;margin-top:clamp(56px,7vw,96px)}
@@ -259,7 +256,6 @@ img,video,svg,canvas{display:block}
 .day .ev.none{color:var(--ink-2)}
 .note{grid-column:1/-1;margin-top:20px;font:var(--t-small);color:var(--ink-2)}
 .day.pre .n small{color:var(--ember)}
-.price .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .price .sum{grid-column:1/6;position:sticky;top:120px;align-self:start}
 .price .num{font:600 clamp(72px,10vw,150px)/.9 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
 .price .per{color:var(--ink-2);margin:14px 0 36px}
@@ -278,20 +274,24 @@ img,video,svg,canvas{display:block}
 .steps ol{counter-reset:s;display:grid;gap:18px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:baseline;color:#E6DBCE}
 .steps li::before{content:counter(s,decimal-leading-zero);font:var(--t-small);font-weight:var(--w-med);font-variant-numeric:tabular-nums;color:var(--ember)}
-.refund{display:grid;gap:10px;padding-top:22px;border-top:1px solid var(--line-2);color:#E6DBCE}
+.refund{border-top:1px solid var(--line-2);color:#E6DBCE}
+.refund summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:56px;padding:12px 0;font:var(--t-body);font-weight:var(--w-med);line-height:var(--lh-ui);color:var(--ink)}
+.refund summary::-webkit-details-marker{display:none}
+.refund .rb{display:grid;gap:10px;padding:4px 0 8px}
+.refund::details-content{height:0;overflow:clip;transition:height .45s var(--ease),content-visibility .45s allow-discrete}
+.refund[open]::details-content{height:auto}
 .refund b{color:var(--ink);font-weight:600}
-.faq .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .faq .h2{grid-column:1/7}
 .faq .list{grid-column:7/13;border-top:1px solid var(--line-2)}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:64px;padding:18px 4px;font:var(--t-h4);letter-spacing:var(--t-h4-ls);text-wrap:balance}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary i{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);transition:transform .45s var(--ease),background .3s,border-color .3s}
-.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
-.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
-.faq details[open] summary i{transform:rotate(180deg);background:var(--ink);color:var(--night);border-color:var(--ink)}
-.faq details[open] summary i::after{opacity:0}
-@media (hover:hover){.faq summary:hover i{border-color:var(--ink)}}
+.faq summary i,.refund summary i{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);transition:transform .45s var(--ease),background .3s,border-color .3s}
+.faq summary i::before,.faq summary i::after,.refund summary i::before,.refund summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.faq summary i::after,.refund summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+.faq details[open] summary i,.refund[open] summary i{transform:rotate(180deg);background:var(--ink);color:var(--night);border-color:var(--ink)}
+.faq details[open] summary i::after,.refund[open] summary i::after{opacity:0}
+@media (hover:hover){.faq summary:hover i,.refund summary:hover i{border-color:var(--ink)}}
 .faq .a{padding:0 60px 24px 4px;color:#E6DBCE;max-width:40em}
 .faq details::details-content{height:0;overflow:clip;transition:height .45s var(--ease),content-visibility .45s allow-discrete}
 .faq details[open]::details-content{height:auto}
@@ -363,7 +363,7 @@ textarea.in{min-height:96px;resize:vertical}
 .dock span{color:var(--ink-2)}
 .dock .btn{flex:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.faq details::details-content{transition:none}
+.faq details::details-content,.refund::details-content{transition:none}
 .js [data-r]{opacity:1;transform:none;transition:none}
 .h5{height:auto}
 .h5 .pin{position:relative;height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:110px var(--pad) 64px}
@@ -373,6 +373,14 @@ textarea.in{min-height:96px;resize:vertical}
 .h5 .hint,[data-hero="5"] .fire .vig{display:none}
 [data-hero="5"] .fire::after{opacity:1}
 .fire .ash{display:none!important}}
+html:not(.js) .h5{height:auto}
+html:not(.js) .h5 .pin{position:relative;height:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:28px;padding:110px var(--pad) clamp(36px,9svh,96px)}
+html:not(.js) .fire .shade{opacity:.5}
+html:not(.js) :is(.h5 .w,.h5 .intro,.h5 .big){position:static;inset:auto;transform:none;opacity:1;visibility:visible;padding:0}
+html:not(.js) .h5 .w{display:block}
+html:not(.js) :is(.h5 .big .acts,.h5 .big .pr,.h5 .big .sub span){opacity:1;transform:none}
+html:not(.js) :is(.h5 .hint,[data-hero="5"] .fire .vig){display:none}
+html:not(.js) [data-hero="5"] .fire::after{opacity:1}
 .fire video::-webkit-media-controls-start-playback-button{display:none!important}
 [data-hero="5"] .top .mark:focus-visible{opacity:1}
 :is(a,button,input,textarea,summary){scroll-margin:96px 0}
@@ -607,9 +615,9 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 <section class="hero h5" data-shade=".66" aria-labelledby="t5">
   <div class="pin">
     <h1 id="t5"><span class="w w1" lang="en">WAKE UP</span> <span class="w w2" lang="en">WOMAN</span><span class="vh">&nbsp;— a women’s retreat in Sri&nbsp;Lanka</span></h1>
-    <div class="intro"><p class="eyebrow" aria-hidden="true">A women’s retreat in Sri Lanka</p><p class="facts"><span>15–22&nbsp;January 2027</span><span>Ahangama</span><span>$2,990</span></p><span class="hint" aria-hidden="true"></span></div>
+    <div class="intro"><p class="eyebrow" aria-hidden="true">A women’s retreat in Sri Lanka</p><p class="facts"><span>15–22&nbsp;January 2027</span><span>Ahangama</span></p><span class="hint" aria-hidden="true"></span></div>
     <p class="vh">A week to be yourself. No explaining. No masks. No roles.</p>
-    <div class="big" inert><p class="pr" aria-hidden="true">A week to be yourself.</p><p class="sub" aria-hidden="true"><span>No explaining.</span><span>No masks.</span><span>No roles.</span></p><div class="acts"><a class="btn" href="#zayavka">Apply</a><a class="link" href="#programa">Retreat programme</a></div></div>
+    <div class="big"><p class="pr" aria-hidden="true">A week to be yourself.</p><p class="sub" aria-hidden="true"><span>No explaining.</span><span>No masks.</span><span>No roles.</span></p><div class="acts"><a class="btn" href="#zayavka">Apply</a><a class="link" href="#programa">Retreat programme</a></div></div>
   </div>
 </section>
 
@@ -625,7 +633,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec who" data-shade=".95" aria-labelledby="s3">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Who it’s for</p>
     <h2 class="h2" id="s3" data-r>For women who are tired of constant transformation</h2>
     <p class="lead a" data-r>Here we’re not mums, not wives, not bosses.</p>
     <p class="trio" data-r><span class="pre">Here you can be</span><span class="w">Unwound.</span><span class="w">Unravelled.</span><span class="w">Undone.</span></p>
@@ -641,7 +648,7 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec hosts" data-shade=".88" aria-labelledby="s4">
   <div class="wrap grid">
-    <div class="hin"><p class="eyebrow" data-r>Your hosts</p>
+    <div class="hin">
     <h2 class="h2" id="s4" data-r>Meeting yourself&nbsp;— without fear, with&nbsp;curiosity</h2>
     <p class="lead" data-r>There are no ‘client’ and ‘therapist’ roles here&nbsp;— just a space where you can take off the mask you’ve worn for years and see who lives underneath.</p></div>
     <article class="host" data-r><div class="ph"><picture><source type="image/avif" srcset="../a/host-alina-s-720.avif 720w, ../a/host-alina-s-1200.avif 1000w" sizes="(max-width:599px) 92vw, 38vw"><img src="../a/host-alina-s-720.webp" srcset="../a/host-alina-s-720.webp 720w, ../a/host-alina-s-1200.webp 1000w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Alina" loading="lazy" decoding="async"></picture></div><h3>I’m Alina</h3><p>Steeped in misty Jungian thought, Eastern Buddhist culture and the Himalayas. Grounded by schema therapy, Gestalt and wandering the world with a rucksack on my back.</p><p class="cred">Master’s in clinical psychology, now in the second stage of training in clinical psychology within the Gestalt approach. I’ve taken an introductory course in sexology. I work under supervision.</p></article>
@@ -663,7 +670,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 <section class="sec prog" id="programa" data-shade=".95" aria-labelledby="s5">
   <div class="wrap grid">
     <div class="p1">
-    <p class="eyebrow" data-r>Day by day</p>
     <h2 class="h2" id="s5" data-r>Programme</h2>
     <p class="lead" data-r>There’s no rigid script. We don’t fit you to the programme&nbsp;— we fit the programme to you.</p>
     <div class="rhythm" data-r><h3>A typical day</h3><ul><li><span class="n">09:00–09:45</span><span class="x">Breathwork, meditation, gently waking the body, light yoga</span></li><li><span class="n">09:45–10:45</span><span class="x">Morning sharing circle</span></li><li><span class="n">10:45–11:45</span><span class="x">Breakfast together in the women’s circle <small class="pay">included</small></span></li></ul></div>
@@ -687,7 +693,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec price" id="tsina" data-shade=".88" aria-labelledby="s6">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Price</p>
     <div class="sum" data-r>
       <h2 class="vh" id="s6">Retreat price</h2>
       <p class="num">$2,990</p>
@@ -708,14 +713,13 @@ html:not(.opened) .h5 .pin{cursor:pointer}
           <li>The balance&nbsp;—&nbsp;$1,490 or €1,300&nbsp;— you bring in cash or transfer by 1&nbsp;January 2027.</li>
         </ol>
       </div>
-      <div class="refund" data-r><p><b>We refund your deposit in full</b> if the retreat doesn’t go ahead or you change your mind before&nbsp;confirmation. After that&nbsp;— no refund, but you can move your place to the&nbsp;February retreat or pass it on to another participant.</p><p><b>If you’ve already paid the balance ($1,490),</b> it is non‑refundable after confirmation&nbsp;— you can pass your place on.</p><p><b>If we cancel the retreat,</b> we refund everything you’ve paid or move you to&nbsp;another date&nbsp;— your&nbsp;choice.</p></div>
+      <details class="refund" data-r><summary>Refund terms <i aria-hidden="true"></i></summary><div class="rb"><p><b>We refund your deposit in full</b> if the retreat doesn’t go ahead or you change your mind before&nbsp;confirmation. After that&nbsp;— no refund, but you can move your place to the&nbsp;February retreat or pass it on to another participant.</p><p><b>If you’ve already paid the balance ($1,490),</b> it is non‑refundable after confirmation&nbsp;— you can pass your place on.</p><p><b>If we cancel the retreat,</b> we refund everything you’ve paid or move you to&nbsp;another date&nbsp;— your&nbsp;choice.</p></div></details>
     </div>
   </div>
 </section>
 
 <section class="sec faq" data-shade=".95" aria-labelledby="s7">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Questions</p>
     <h2 class="h2" id="s7" data-r>Questions and&nbsp;answers</h2>
     <div class="list" data-r>
       <details><summary>Do I need any experience of yoga, meditation or therapy? <i aria-hidden="true"></i></summary><p class="a">No. The yoga is gentle, and we choose the other practices for the group&nbsp;— for whatever you arrive with.</p></details>
@@ -1000,6 +1004,7 @@ html:not(.opened) .h5 .pin{cursor:pointer}
   const lastP = { reset() {} };
   if (hero === '5' && !reduce) {
     const pin = heroEl.querySelector('.pin'), big = heroEl.querySelector('.big'), intro = heroEl.querySelector('.intro');
+    big.inert = true;
     const w1 = heroEl.querySelector('.w1'), w2 = heroEl.querySelector('.w2'), fire = document.querySelector('.fire'), bar = document.querySelector('.top');
     const ring = fire.querySelector('.ring'), media = fire.querySelector('.media'), vig = fire.querySelector('.vig');
     d.classList.add('ring-on');

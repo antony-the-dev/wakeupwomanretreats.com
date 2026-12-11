@@ -2,7 +2,7 @@
 <html lang="uk" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-ylkvadLkGRBBiCH6qzQRqNLTV4PPhw1rrbWwC4QbWGE='; style-src 'sha256-bRPGDC58oyDMsWIzp8Itv4OguEc/lWNAgn7VvnJRQfI='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-Uxg7Bau1x6Pkj57TmheDlZfZzD36Z7atcUbR7OKI894='; style-src 'sha256-1KoDrIy+eTzPVXMd8txvmbWjAzjb+O5kLTfbasFy9mA='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wake Up Woman&nbsp;— жіночий ретрит на&nbsp;Шрі-Ланці, січень 2027</title>
@@ -192,7 +192,6 @@ img,video,svg,canvas{display:block}
 .why .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .why .h2{grid-column:1/10;font:var(--t-display);letter-spacing:var(--t-display-ls)}
 .why .lead{grid-column:7/13;margin-top:clamp(36px,5vw,64px)}
-.who .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .who .h2{grid-column:1/9}
 .who .lead.a{grid-column:7/13;margin-top:32px}
 .trio{grid-column:1/-1;margin:clamp(48px,6vw,88px) 0 0}
@@ -208,7 +207,6 @@ img,video,svg,canvas{display:block}
 .window cite{display:block;margin-top:28px;font-style:normal;color:var(--ink)}
 .hin{display:contents}
 .nw{white-space:nowrap}
-.hosts .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .hosts .h2{grid-column:1/9}
 .hosts .lead{grid-column:7/13;margin:32px 0 clamp(48px,6vw,80px)}
 .host{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(16px,2.4vw,32px);border-top:1px solid var(--line-2);padding:clamp(24px,3vw,36px) 0}
@@ -235,7 +233,6 @@ img,video,svg,canvas{display:block}
 .asks ul{columns:2;column-gap:clamp(16px,2.4vw,32px);border-top:1px solid var(--line-2);padding-top:clamp(28px,3vw,40px)}
 .asks li{break-inside:avoid;font:var(--t-h3);letter-spacing:var(--t-h3-ls);margin-bottom:.55em;text-wrap:balance}
 .asks li:nth-child(even){color:var(--ink-2)}
-.prog .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .prog .h2{grid-column:1/7}
 .prog .lead{grid-column:7/13;align-self:end}
 .rhythm{grid-column:1/-1;margin-top:clamp(56px,7vw,96px)}
@@ -260,7 +257,6 @@ img,video,svg,canvas{display:block}
 .day .ev.none{color:var(--ink-2)}
 .note{grid-column:1/-1;margin-top:20px;font:var(--t-small);color:var(--ink-2)}
 .day.pre .n small{color:var(--ember)}
-.price .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .price .sum{grid-column:1/6;position:sticky;top:120px;align-self:start}
 .price .num{font:600 clamp(72px,10vw,150px)/.9 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
 .price .per{color:var(--ink-2);margin:14px 0 36px}
@@ -279,20 +275,24 @@ img,video,svg,canvas{display:block}
 .steps ol{counter-reset:s;display:grid;gap:18px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:baseline;color:#E6DBCE}
 .steps li::before{content:counter(s,decimal-leading-zero);font:var(--t-small);font-weight:var(--w-med);font-variant-numeric:tabular-nums;color:var(--ember)}
-.refund{display:grid;gap:10px;padding-top:22px;border-top:1px solid var(--line-2);color:#E6DBCE}
+.refund{border-top:1px solid var(--line-2);color:#E6DBCE}
+.refund summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:56px;padding:12px 0;font:var(--t-body);font-weight:var(--w-med);line-height:var(--lh-ui);color:var(--ink)}
+.refund summary::-webkit-details-marker{display:none}
+.refund .rb{display:grid;gap:10px;padding:4px 0 8px}
+.refund::details-content{height:0;overflow:clip;transition:height .45s var(--ease),content-visibility .45s allow-discrete}
+.refund[open]::details-content{height:auto}
 .refund b{color:var(--ink);font-weight:600}
-.faq .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .faq .h2{grid-column:1/7}
 .faq .list{grid-column:7/13;border-top:1px solid var(--line-2)}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:64px;padding:18px 4px;font:var(--t-h4);letter-spacing:var(--t-h4-ls);text-wrap:balance}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary i{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);transition:transform .45s var(--ease),background .3s,border-color .3s}
-.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
-.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
-.faq details[open] summary i{transform:rotate(180deg);background:var(--ink);color:var(--night);border-color:var(--ink)}
-.faq details[open] summary i::after{opacity:0}
-@media (hover:hover){.faq summary:hover i{border-color:var(--ink)}}
+.faq summary i,.refund summary i{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);transition:transform .45s var(--ease),background .3s,border-color .3s}
+.faq summary i::before,.faq summary i::after,.refund summary i::before,.refund summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.faq summary i::after,.refund summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+.faq details[open] summary i,.refund[open] summary i{transform:rotate(180deg);background:var(--ink);color:var(--night);border-color:var(--ink)}
+.faq details[open] summary i::after,.refund[open] summary i::after{opacity:0}
+@media (hover:hover){.faq summary:hover i,.refund summary:hover i{border-color:var(--ink)}}
 .faq .a{padding:0 60px 24px 4px;color:#E6DBCE;max-width:40em}
 .faq details::details-content{height:0;overflow:clip;transition:height .45s var(--ease),content-visibility .45s allow-discrete}
 .faq details[open]::details-content{height:auto}
@@ -364,7 +364,7 @@ textarea.in{min-height:96px;resize:vertical}
 .dock span{color:var(--ink-2)}
 .dock .btn{flex:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.faq details::details-content{transition:none}
+.faq details::details-content,.refund::details-content{transition:none}
 .js [data-r]{opacity:1;transform:none;transition:none}
 .h5{height:auto}
 .h5 .pin{position:relative;height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:110px var(--pad) 64px}
@@ -374,6 +374,14 @@ textarea.in{min-height:96px;resize:vertical}
 .h5 .hint,[data-hero="5"] .fire .vig{display:none}
 [data-hero="5"] .fire::after{opacity:1}
 .fire .ash{display:none!important}}
+html:not(.js) .h5{height:auto}
+html:not(.js) .h5 .pin{position:relative;height:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:28px;padding:110px var(--pad) clamp(36px,9svh,96px)}
+html:not(.js) .fire .shade{opacity:.5}
+html:not(.js) :is(.h5 .w,.h5 .intro,.h5 .big){position:static;inset:auto;transform:none;opacity:1;visibility:visible;padding:0}
+html:not(.js) .h5 .w{display:block}
+html:not(.js) :is(.h5 .big .acts,.h5 .big .pr,.h5 .big .sub span){opacity:1;transform:none}
+html:not(.js) :is(.h5 .hint,[data-hero="5"] .fire .vig){display:none}
+html:not(.js) [data-hero="5"] .fire::after{opacity:1}
 .fire video::-webkit-media-controls-start-playback-button{display:none!important}
 [data-hero="5"] .top .mark:focus-visible{opacity:1}
 :is(a,button,input,textarea,summary){scroll-margin:96px 0}
@@ -608,9 +616,9 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 <section class="hero h5" data-shade=".66" aria-labelledby="t5">
   <div class="pin">
     <h1 id="t5"><span class="w w1" lang="en">WAKE UP</span> <span class="w w2" lang="en">WOMAN</span><span class="vh">&nbsp;— жіночий ретрит на&nbsp;Шрі-Ланці</span></h1>
-    <div class="intro"><p class="eyebrow" aria-hidden="true">Жіночий ретрит на&nbsp;Шрі-Ланці</p><p class="facts"><span>15–22&nbsp;січня 2027</span><span>Ахангама</span><span>$2&nbsp;990</span></p><span class="hint" aria-hidden="true"></span></div>
+    <div class="intro"><p class="eyebrow" aria-hidden="true">Жіночий ретрит на&nbsp;Шрі-Ланці</p><p class="facts"><span>15–22&nbsp;січня 2027</span><span>Ахангама</span></p><span class="hint" aria-hidden="true"></span></div>
     <p class="vh">Тиждень бути собою. Без пояснень. Без масок. Без ролей.</p>
-    <div class="big" inert><p class="pr" aria-hidden="true">Тиждень бути собою.</p><p class="sub" aria-hidden="true"><span>Без пояснень.</span><span>Без масок.</span><span>Без ролей.</span></p><div class="acts"><a class="btn" href="#zayavka">Залишити заявку</a><a class="link" href="#programa">Програма ретриту</a></div></div>
+    <div class="big"><p class="pr" aria-hidden="true">Тиждень бути собою.</p><p class="sub" aria-hidden="true"><span>Без пояснень.</span><span>Без масок.</span><span>Без ролей.</span></p><div class="acts"><a class="btn" href="#zayavka">Залишити заявку</a><a class="link" href="#programa">Програма ретриту</a></div></div>
   </div>
 </section>
 
@@ -626,7 +634,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec who" data-shade=".95" aria-labelledby="s3">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Для кого</p>
     <h2 class="h2" id="s3" data-r>Для жінок, які&nbsp;втомилися від&nbsp;постійних трансформацій</h2>
     <p class="lead a" data-r>Тут ми не&nbsp;мами, не&nbsp;дружини й&nbsp;не&nbsp;начальниці.</p>
     <p class="trio" data-r><span class="pre">Тут можна бути</span><span class="w">Розслабленою.</span><span class="w">Розібраною.</span><span class="w">Розхристаною.</span></p>
@@ -642,7 +649,7 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec hosts" data-shade=".88" aria-labelledby="s4">
   <div class="wrap grid">
-    <div class="hin"><p class="eyebrow" data-r>Ведучі</p>
+    <div class="hin">
     <h2 class="h2" id="s4" data-r>Зустрітися із&nbsp;собою&nbsp;— без&nbsp;страху, з&nbsp;цікавістю</h2>
     <p class="lead" data-r>Тут немає ролей «клієнт» і&nbsp;«терапевт»&nbsp;— є&nbsp;простір, де&nbsp;можна зняти маску, яку носиш роками, і&nbsp;побачити, хто під нею живе.</p></div>
     <article class="host" data-r><div class="ph"><picture><source type="image/avif" srcset="a/host-alina-s-720.avif 720w, a/host-alina-s-1200.avif 1000w" sizes="(max-width:599px) 92vw, 38vw"><img src="a/host-alina-s-720.webp" srcset="a/host-alina-s-720.webp 720w, a/host-alina-s-1200.webp 1000w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Аліна" loading="lazy" decoding="async"></picture></div><h3>Я&nbsp;Аліна</h3><p>Просякнута туманним юнгіанством, східною буддистською культурою та&nbsp;Гімалаями. Заземлена <span class="nw">схема-терапією</span>, гештальтом і&nbsp;блуканням світом із&nbsp;рюкзаком за&nbsp;плечима.</p><p class="cred">Магістр клінічної психології, студентка II ступеня НАГТУ за&nbsp;спеціалізацією «Клінічна психологія в&nbsp;гештальт-підході». Прослухала базовий курс із&nbsp;сексології. Працюю під супервізією.</p></article>
@@ -664,7 +671,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 <section class="sec prog" id="programa" data-shade=".95" aria-labelledby="s5">
   <div class="wrap grid">
     <div class="p1">
-    <p class="eyebrow" data-r>По&nbsp;днях</p>
     <h2 class="h2" id="s5" data-r>Програма</h2>
     <p class="lead" data-r>Жорсткого сценарію немає. Не&nbsp;вас підлаштовуємо під програму, а&nbsp;програму&nbsp;— під вас.</p>
     <div class="rhythm" data-r><h3>Ритм дня</h3><ul><li><span class="n">09:00–09:45</span><span class="x">Дихальні практики, медитація, мʼяке пробудження тіла, легка йога</span></li><li><span class="n">09:45–10:45</span><span class="x">Ранковий шеринг</span></li><li><span class="n">10:45–11:45</span><span class="x">Спільний сніданок у&nbsp;жіночому колі <small class="pay">у&nbsp;ціні</small></span></li></ul></div>
@@ -688,7 +694,6 @@ html:not(.opened) .h5 .pin{cursor:pointer}
 
 <section class="sec price" id="tsina" data-shade=".88" aria-labelledby="s6">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Вартість</p>
     <div class="sum" data-r>
       <h2 class="vh" id="s6">Вартість ретриту</h2>
       <p class="num">$2&nbsp;990</p>
@@ -709,14 +714,13 @@ html:not(.opened) .h5 .pin{cursor:pointer}
           <li>Решту&nbsp;— $1&nbsp;490 або €1&nbsp;300&nbsp;— привозите готівкою або переказуєте на&nbsp;рахунок до&nbsp;1&nbsp;січня 2027.</li>
         </ol>
       </div>
-      <div class="refund" data-r><p><b>Передоплату повертаємо повністю,</b> якщо ретрит не&nbsp;відбудеться або ви передумаєте до&nbsp;підтвердження. Пізніше&nbsp;— не&nbsp;повертаємо, але участь можна перенести на&nbsp;лютий або передати місце іншій учасниці.</p><p><b>Решту ($1&nbsp;490), якщо ви її вже сплатили,</b> після підтвердження не&nbsp;повертаємо&nbsp;— місце можна передати.</p><p><b>Якщо ретрит скасуємо ми,</b> повертаємо всю сплачену суму або переносимо на&nbsp;іншу дату&nbsp;— на&nbsp;ваш вибір.</p></div>
+      <details class="refund" data-r><summary>Умови повернення <i aria-hidden="true"></i></summary><div class="rb"><p><b>Передоплату повертаємо повністю,</b> якщо ретрит не&nbsp;відбудеться або ви передумаєте до&nbsp;підтвердження. Пізніше&nbsp;— не&nbsp;повертаємо, але участь можна перенести на&nbsp;лютий або передати місце іншій учасниці.</p><p><b>Решту ($1&nbsp;490), якщо ви її вже сплатили,</b> після підтвердження не&nbsp;повертаємо&nbsp;— місце можна передати.</p><p><b>Якщо ретрит скасуємо ми,</b> повертаємо всю сплачену суму або переносимо на&nbsp;іншу дату&nbsp;— на&nbsp;ваш вибір.</p></div></details>
     </div>
   </div>
 </section>
 
 <section class="sec faq" data-shade=".95" aria-labelledby="s7">
   <div class="wrap grid">
-    <p class="eyebrow" data-r>Питання</p>
     <h2 class="h2" id="s7" data-r>Питання й&nbsp;відповіді</h2>
     <div class="list" data-r>
       <details><summary>Чи&nbsp;потрібен досвід йоги, медитацій або терапії? <i aria-hidden="true"></i></summary><p class="a">Ні. Йога легка, решту практик добираємо під групу&nbsp;— під те, з&nbsp;чим ви приїдете.</p></details>
@@ -1001,6 +1005,7 @@ html:not(.opened) .h5 .pin{cursor:pointer}
   const lastP = { reset() {} };
   if (hero === '5' && !reduce) {
     const pin = heroEl.querySelector('.pin'), big = heroEl.querySelector('.big'), intro = heroEl.querySelector('.intro');
+    big.inert = true;
     const w1 = heroEl.querySelector('.w1'), w2 = heroEl.querySelector('.w2'), fire = document.querySelector('.fire'), bar = document.querySelector('.top');
     const ring = fire.querySelector('.ring'), media = fire.querySelector('.media'), vig = fire.querySelector('.vig');
     d.classList.add('ring-on');
