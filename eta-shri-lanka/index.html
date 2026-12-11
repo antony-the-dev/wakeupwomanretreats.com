@@ -19,6 +19,7 @@
 <link rel="icon" href="../a/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../a/apple-touch-icon.png">
 <link rel="preload" href="../a/onest-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../a/dance.avif" as="image" type="image/avif">
 <style>
 @font-face{font-family:Onest;font-weight:400 600;font-style:normal;font-display:swap;src:url(../a/onest-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Onest;font-weight:400 600;font-style:normal;font-display:swap;src:url(../a/onest-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -61,6 +62,28 @@ th{color:var(--mute);font-weight:500}
 footer{max-width:700px;margin:0 auto;padding:0 clamp(20px,5vw,40px) 48px;color:var(--mute);font-size:14px}
 footer a{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
+/* Hallmark 11.12.2026: вогонь угорі, знак Jost, заголовки як на головній, заклик-вікно, підвал як на головній */
+@font-face{font-family:Jost;font-weight:500;font-style:normal;font-display:swap;src:url(../a/jost-wuw.woff2) format('woff2');unicode-range:U+20,U+41,U+45,U+4B,U+4D-50,U+55,U+57}
+html,body{overflow-x:clip}
+body{position:relative}
+body::before{content:"";position:absolute;z-index:-1;inset:0 0 auto 0;height:clamp(380px,56svh,580px);background:linear-gradient(180deg,rgba(11,8,7,.8) 8%,rgba(11,8,7,.68) 30%,rgba(11,8,7,.86) 55%,#0B0807 92%),url(../a/dance.avif) 50% 38%/cover no-repeat}
+.nav .mark{font:500 14px/1 Jost,Onest,sans-serif;letter-spacing:.2em}
+article{max-width:36em}
+h1{font-weight:600;letter-spacing:-.035em;line-height:1.05;font-size:clamp(34px,5.2vw,56px);margin:clamp(56px,10svh,120px) 0 16px}
+.upd{margin-bottom:clamp(48px,8svh,96px)}
+.upd+p{font-size:clamp(19px,1.2vw + 12px,22px);line-height:1.5;color:var(--ink)}
+h2{font-weight:600;font-size:clamp(24px,1.6vw + 16px,30px);letter-spacing:-.02em;line-height:1.2;margin:64px 0 12px}
+h3{font-weight:600;font-size:19px;letter-spacing:-.01em}
+.cta{position:relative;isolation:isolate;margin:72px 0 0;padding:clamp(28px,5vw,48px);border:0;border-radius:2px;background:linear-gradient(180deg,rgba(11,8,7,.66),rgba(11,8,7,.9)),url(../a/dance.avif) 50% 30%/cover}
+.cta p{font-size:clamp(20px,1.4vw + 14px,24px);line-height:1.4;font-weight:500}
+.cta .meta{font-size:15px;font-weight:400;margin-top:10px}
+.btn{min-height:54px;padding:0 30px;color:#140E0B}
+.more{margin-top:20px;color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+footer .mark{font:500 14px/1 Jost,Onest,sans-serif;letter-spacing:.2em;color:var(--ink);text-decoration:none;flex-basis:100%;margin-bottom:12px}
+footer a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none}
+.nav a:not(.mark){color:var(--body)}
+.cta .meta{color:var(--body)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Віза на Шрі-Ланку для українців у 2027 році: як оформити ETA","description":"Так, українцям потрібна віза на Шрі-Ланку — електронний дозвіл ETA: 50 доларів, онлайн на eta.gov.lk, 30 днів. Як оформити й що перевіряють на кордоні.","inLanguage":"uk","mainEntityOfPage":"https://wakeupwomanretreats.com/eta-shri-lanka/","datePublished":"2026-12-11","dateModified":"2026-12-11","image":"https://wakeupwomanretreats.com/a/og.jpg","author":{"@type":"Organization","name":"Wake Up Woman Retreats","url":"https://wakeupwomanretreats.com/"},"publisher":{"@type":"Organization","name":"Wake Up Woman Retreats","url":"https://wakeupwomanretreats.com/","logo":{"@type":"ImageObject","url":"https://wakeupwomanretreats.com/a/logo-512.png"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wake Up Woman","item":"https://wakeupwomanretreats.com/"},{"@type":"ListItem","position":2,"name":"Віза на Шрі-Ланку для українців у 2027 році: як оформити ETA","item":"https://wakeupwomanretreats.com/eta-shri-lanka/"}]}</script>
@@ -68,7 +91,7 @@ footer a{color:var(--mute)}
 </head>
 <body>
 <main>
-<nav class="nav" aria-label="Навігація"><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="../">Про ретрит →</a></nav>
+<nav class="nav" aria-label="Навігація"><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="../">Про ретрит</a></nav>
 <article>
 <h1>Віза на&nbsp;<span class="nw">Шрі-Ланку</span> для українців у&nbsp;2027 році: як оформити ETA</h1>
 <p class="upd">Оновлено <time datetime="2026-12-11">11 грудня 2026</time></p>
@@ -118,13 +141,13 @@ footer a{color:var(--mute)}
 <aside class="cta" aria-label="Ретрит Wake Up Woman">
 <p>Учасницям жіночого ретриту Wake Up Woman ETA оформлюємо ми&nbsp;— а&nbsp;далі тиждень бути собою: без пояснень, без масок, без ролей.<span class="meta"><span class="nw">15–22</span> січня 2027 · Ахангама · $2 990</span></p>
 <a class="btn" href="../">Подивитися ретрит</a>
-<a class="more" href="../shri-lanka-v-sichni/">Ще: <span class="nw">Шрі-Ланка</span> в&nbsp;січні: погода, океан і&nbsp;що чекати на&nbsp;півдні →</a>
+<a class="more" href="../shri-lanka-v-sichni/">Читати далі: <span class="nw">Шрі-Ланка</span> в&nbsp;січні: погода, океан і&nbsp;що чекати на&nbsp;півдні</a>
 </aside>
 <section class="src" aria-label="Джерела"><h2>Джерела</h2>
 <p>Перевірено 11.12.2026.</p>
 <ul><li><a href="https://www.eta.gov.lk/slvisa/" rel="noopener">eta.gov.lk: офіційний сайт ETA, оголошення</a>&nbsp;— ETA до&nbsp;прибуття для всіх іноземців, 40 країн із&nbsp;безкоштовною ETA.</li><li><a href="https://www.eta.gov.lk/slvisa/visainfo/fees.jsp?locale=en_US" rel="noopener">eta.gov.lk: Fees</a>&nbsp;— 50 і&nbsp;60 доларів, діти до&nbsp;12 років, транзит, список країн.</li><li><a href="https://www.eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US" rel="noopener">eta.gov.lk: How to apply</a>&nbsp;— кроки, вимоги на&nbsp;кордоні, три місяці на&nbsp;вʼїзд, продовження, оформлення в&nbsp;аеропорту.</li><li><a href="https://www.eta.gov.lk/slvisa/visainfo/shortvisit.jsp?locale=en_US" rel="noopener">eta.gov.lk: Short visit</a>&nbsp;— цілі туристичної ETA, 30 днів і&nbsp;два вʼїзди.</li><li><a href="https://www.eta.gov.lk/slvisa/visainfo/faq.jsp?locale=en_US" rel="noopener">eta.gov.lk: FAQ</a>&nbsp;— збір не&nbsp;повертають, помилка в&nbsp;анкеті, картки.</li><li><a href="https://www.immigration.gov.lk/pages_e.php?id=14" rel="noopener">Департамент імміграції та&nbsp;еміграції <span class="nw">Шрі-Ланки</span>: загальні умови вʼїзду</a> і <a href="https://www.immigration.gov.lk/pages_e.php?id=60" rel="noopener">безкоштовна віза для 40 країн</a></li><li><a href="https://oman.embassy.gov.lk/wp-content/uploads/2026/08/Mandatory-Electronic-Travel-Authorization-1.pdf" rel="noopener">Посольство <span class="nw">Шрі-Ланки</span> в&nbsp;Омані: ETA&nbsp;— до&nbsp;початку подорожі, 16.08.2026</a></li><li><a href="https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security" rel="noopener">GOV.UK: Sri Lanka&nbsp;— safety and security</a>&nbsp;— татуювання із&nbsp;зображенням Будди.</li><li><a href="https://tripadvisor.mfa.gov.ua/?p=791" rel="noopener">МЗС України: <span class="nw">Шрі-Ланка</span>, інформація для подорожніх</a>&nbsp;— візовий режим, порада щодо страховки; сторінка 2017 року, частина даних на&nbsp;ній застаріла.</li><li><a href="https://mfa.gov.ua/embassies/shri-lanka" rel="noopener">МЗС України: посольства, <span class="nw">Шрі-Ланка</span></a>&nbsp;— посольство <span class="nw">Шрі-Ланки</span> в&nbsp;Туреччині, почесне консульство в&nbsp;Києві.</li><li><a href="https://india.mfa.gov.ua/news/do-uvagi-gromadyan-ukrayini-yaki-planuyut-podorozh-do-shri-lanki-procedura-oformlennya-vizi" rel="noopener">Посольство України в&nbsp;Індії: оформлення віз через eta.gov.lk, 07.10.2024</a></li><li><a href="https://www.newswire.lk/2026/11/24/sri-lanka-temporarily-allows-eligible-travellers-to-fly-without-prior-eta-amid-website-maintenance/" rel="noopener">Newswire.lk: тимчасове оформлення ETA після прильоту, 24.11.2026</a> і <a href="https://visasnews.com/en/sri-lankas-eta-system-shows-signs-of-recovery/" rel="noopener">VisasNews: портал знову обробляє заявки, 01.12.2026</a>&nbsp;— вторинні джерела.</li></ul></section>
 </article>
 </main>
-<footer><a href="../privacy/">Конфіденційність</a> · <a href="../terms/">Умови участі</a> · <a href="https://www.instagram.com/wakeupwoman.retreats/" rel="noopener">Instagram</a></footer>
+<footer><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="https://www.instagram.com/wakeupwoman.retreats/" rel="noopener">Instagram</a><a href="mailto:wakeupwomanretreats@gmail.com">wakeupwomanretreats@gmail.com</a><a href="../terms/">Умови участі</a><a href="../privacy/">Конфіденційність</a></footer>
 </body>
 </html>

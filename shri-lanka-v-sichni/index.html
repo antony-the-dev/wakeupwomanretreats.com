@@ -19,6 +19,7 @@
 <link rel="icon" href="../a/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../a/apple-touch-icon.png">
 <link rel="preload" href="../a/onest-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../a/dance.avif" as="image" type="image/avif">
 <style>
 @font-face{font-family:Onest;font-weight:400 600;font-style:normal;font-display:swap;src:url(../a/onest-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Onest;font-weight:400 600;font-style:normal;font-display:swap;src:url(../a/onest-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -61,6 +62,28 @@ th{color:var(--mute);font-weight:500}
 footer{max-width:700px;margin:0 auto;padding:0 clamp(20px,5vw,40px) 48px;color:var(--mute);font-size:14px}
 footer a{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
+/* Hallmark 11.12.2026: вогонь угорі, знак Jost, заголовки як на головній, заклик-вікно, підвал як на головній */
+@font-face{font-family:Jost;font-weight:500;font-style:normal;font-display:swap;src:url(../a/jost-wuw.woff2) format('woff2');unicode-range:U+20,U+41,U+45,U+4B,U+4D-50,U+55,U+57}
+html,body{overflow-x:clip}
+body{position:relative}
+body::before{content:"";position:absolute;z-index:-1;inset:0 0 auto 0;height:clamp(380px,56svh,580px);background:linear-gradient(180deg,rgba(11,8,7,.8) 8%,rgba(11,8,7,.68) 30%,rgba(11,8,7,.86) 55%,#0B0807 92%),url(../a/dance.avif) 50% 38%/cover no-repeat}
+.nav .mark{font:500 14px/1 Jost,Onest,sans-serif;letter-spacing:.2em}
+article{max-width:36em}
+h1{font-weight:600;letter-spacing:-.035em;line-height:1.05;font-size:clamp(34px,5.2vw,56px);margin:clamp(56px,10svh,120px) 0 16px}
+.upd{margin-bottom:clamp(48px,8svh,96px)}
+.upd+p{font-size:clamp(19px,1.2vw + 12px,22px);line-height:1.5;color:var(--ink)}
+h2{font-weight:600;font-size:clamp(24px,1.6vw + 16px,30px);letter-spacing:-.02em;line-height:1.2;margin:64px 0 12px}
+h3{font-weight:600;font-size:19px;letter-spacing:-.01em}
+.cta{position:relative;isolation:isolate;margin:72px 0 0;padding:clamp(28px,5vw,48px);border:0;border-radius:2px;background:linear-gradient(180deg,rgba(11,8,7,.66),rgba(11,8,7,.9)),url(../a/dance.avif) 50% 30%/cover}
+.cta p{font-size:clamp(20px,1.4vw + 14px,24px);line-height:1.4;font-weight:500}
+.cta .meta{font-size:15px;font-weight:400;margin-top:10px}
+.btn{min-height:54px;padding:0 30px;color:#140E0B}
+.more{margin-top:20px;color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+footer .mark{font:500 14px/1 Jost,Onest,sans-serif;letter-spacing:.2em;color:var(--ink);text-decoration:none;flex-basis:100%;margin-bottom:12px}
+footer a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none}
+.nav a:not(.mark){color:var(--body)}
+.cta .meta{color:var(--body)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Шрі-Ланка в січні: погода, океан і що чекати на півдні","description":"У січні на півдні й заході Шрі-Ланки сухий сезон: удень близько 30 °C, вода 27–28 °C, у Галле 87 мм дощу за місяць. На сході — дощі. Цифри метеослужби.","inLanguage":"uk","mainEntityOfPage":"https://wakeupwomanretreats.com/shri-lanka-v-sichni/","datePublished":"2026-12-11","dateModified":"2026-12-11","image":"https://wakeupwomanretreats.com/a/og.jpg","author":{"@type":"Organization","name":"Wake Up Woman Retreats","url":"https://wakeupwomanretreats.com/"},"publisher":{"@type":"Organization","name":"Wake Up Woman Retreats","url":"https://wakeupwomanretreats.com/","logo":{"@type":"ImageObject","url":"https://wakeupwomanretreats.com/a/logo-512.png"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wake Up Woman","item":"https://wakeupwomanretreats.com/"},{"@type":"ListItem","position":2,"name":"Шрі-Ланка в січні: погода, океан і що чекати на півдні","item":"https://wakeupwomanretreats.com/shri-lanka-v-sichni/"}]}</script>
@@ -68,7 +91,7 @@ footer a{color:var(--mute)}
 </head>
 <body>
 <main>
-<nav class="nav" aria-label="Навігація"><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="../">Про ретрит →</a></nav>
+<nav class="nav" aria-label="Навігація"><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="../">Про ретрит</a></nav>
 <article>
 <h1><span class="nw">Шрі-Ланка</span> в&nbsp;січні: погода, океан і&nbsp;що чекати на&nbsp;півдні</h1>
 <p class="upd">Оновлено <time datetime="2026-12-11">11 грудня 2026</time></p>
@@ -105,13 +128,13 @@ footer a{color:var(--mute)}
 <aside class="cta" aria-label="Ретрит Wake Up Woman">
 <p>Ми пишемо про січень в&nbsp;Ахангамі, бо самі проводимо там жіночий ретрит Wake Up Woman&nbsp;— тиждень бути собою: без пояснень, без масок, без ролей.<span class="meta"><span class="nw">15–22</span> січня 2027 · Ахангама · $2 990</span></p>
 <a class="btn" href="../">Подивитися ретрит</a>
-<a class="more" href="../eta-shri-lanka/">Ще: Віза на&nbsp;<span class="nw">Шрі-Ланку</span> для українців у&nbsp;2027 році: як оформити ETA →</a>
+<a class="more" href="../eta-shri-lanka/">Читати далі: Віза на&nbsp;<span class="nw">Шрі-Ланку</span> для українців у&nbsp;2027 році: як оформити ETA</a>
 </aside>
 <section class="src" aria-label="Джерела"><h2>Джерела</h2>
 <p>Перевірено 11.12.2026.</p>
 <ul><li><a href="https://meteo.gov.lk/climate/statistics" rel="noopener">Департамент метеорології <span class="nw">Шрі-Ланки</span>: кліматичні норми <span class="nw">1991–2020</span> за&nbsp;станціями</a>&nbsp;— температура й&nbsp;опади в&nbsp;таблиці та&nbsp;в&nbsp;тексті.</li><li><a href="https://www.statistics.gov.lk/abstract2024/chapter1" rel="noopener">Департамент перепису і&nbsp;статистики <span class="nw">Шрі-Ланки</span>: Statistical Abstract 2024, розділ 1</a>&nbsp;— сезони мусонів; опади в&nbsp;Галле в&nbsp;січні 2018 і&nbsp;2021 років (таблиця 1.6, дані Департаменту метеорології).</li><li><a href="https://www.timeanddate.com/sun/sri-lanka/galle?month=1&amp;year=2027" rel="noopener">timeanddate.com: схід і&nbsp;захід сонця в&nbsp;Галле, січень 2027</a></li><li><a href="https://www.climatestotravel.com/climate/sri-lanka/galle" rel="noopener">Climates to Travel: клімат Галле</a>&nbsp;— дощові дні й&nbsp;температура води; орієнтовно.</li><li><a href="https://seatemperature.info/january/galle-water-temperature.html" rel="noopener">seatemperature.info: температура води в&nbsp;Галле в&nbsp;січні</a>&nbsp;— супутникові дані й&nbsp;заміри; орієнтовно.</li><li><a href="https://www.resplendentceylon.com/our-journal/seasonal-surf-guide-to-sri-lankas-south-coast/" rel="noopener">Resplendent Ceylon: сезони серфінгу на&nbsp;південному узбережжі, 29.04.2026</a>&nbsp;— хвилі в&nbsp;Ахангамі, Велігамі й&nbsp;Міріссі.</li><li><a href="https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security" rel="noopener">GOV.UK: Sri Lanka&nbsp;— safety and security</a>&nbsp;— прибій і&nbsp;течії, храми, алкоголь у&nbsp;релігійні свята.</li><li><a href="https://news.coastguard.gov.lk/news/2026/01/31/202601310930/" rel="noopener">Берегова охорона <span class="nw">Шрі-Ланки</span>: порятунок у&nbsp;січні 2026</a></li><li><a href="https://tripadvisor.mfa.gov.ua/?p=791" rel="noopener">МЗС України: <span class="nw">Шрі-Ланка</span>, інформація для подорожніх</a>&nbsp;— денге, різниця в&nbsp;часі; сторінка 2017 року.</li><li><a href="https://newsfirst.lk/2026/01/15/national-dengue-control-unit-warns-of-rising-number-of-dengue-cases-across-the-island" rel="noopener">News 1st: сплеск денге в&nbsp;округах Галле й&nbsp;Матара, 15.01.2026</a> і <a href="https://www.sundaytimes.lk/260801/news/dengue-cases-exceed-85000-as-health-officials-urge-greater-public-vigilance-651084.html" rel="noopener">Sunday Times: понад 85 000 випадків денге, 02.08.2026</a>&nbsp;— дані підрозділу з&nbsp;контролю денге; вторинні джерела.</li><li><a href="https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027" rel="noopener">Центральний банк <span class="nw">Шрі-Ланки</span>: банківські й&nbsp;державні свята 2027</a> і <a href="https://www.dailymirror.lk/breaking-news/2027-public-and-bank-holidays-gazetted/108-344844" rel="noopener">Daily Mirror: державні свята 2027 року, 06.07.2026</a></li><li><a href="https://www.dailymirror.lk/breaking-news/Excise-Department-announces-19-dry-days-for-2026/108-333109" rel="noopener">Daily Mirror: дні без продажу алкоголю у&nbsp;2026 році, 16.02.2026</a>&nbsp;— список Акцизного департаменту; списку на&nbsp;2027 рік ми не&nbsp;знайшли.</li><li><a href="https://en.wikipedia.org/wiki/Ahangama" rel="noopener">Wikipedia: Ahangama</a>&nbsp;— відстань до&nbsp;Галле, координати.</li></ul></section>
 </article>
 </main>
-<footer><a href="../privacy/">Конфіденційність</a> · <a href="../terms/">Умови участі</a> · <a href="https://www.instagram.com/wakeupwoman.retreats/" rel="noopener">Instagram</a></footer>
+<footer><a class="mark" href="../" lang="en">WAKE UP WOMAN</a><a href="https://www.instagram.com/wakeupwoman.retreats/" rel="noopener">Instagram</a><a href="mailto:wakeupwomanretreats@gmail.com">wakeupwomanretreats@gmail.com</a><a href="../terms/">Умови участі</a><a href="../privacy/">Конфіденційність</a></footer>
 </body>
 </html>
