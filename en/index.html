@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-1AKMaCizMDrpw8d0yPzN3Wli46FmqktLvW8/X4K0fBE='; style-src 'sha256-h0aShC7VJh+2DM6NeAbkghcRJVhm9JaHYXF7UIaMFBY='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-xLYY5R+QIGS30AiYsjW9e4C+ZuL7L4jtUsMcAVo8qEI='; style-src 'sha256-j8v4PIEitGepmpakKh8L7ZrhFs2X96ao7eHDTdCU0Jc='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -593,6 +593,7 @@ main>.window.window.place{min-height:var(--h);padding:0;display:block;background
 .place .sh{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:-1;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(11,8,7,.5))}
 @keyframes mdrift{from{transform:scale(1.03) translate3d(0,0,0)}to{transform:scale(1.06) translate3d(-.8%,-.6%,0)}}
 @media (prefers-reduced-motion:reduce){.place .ph{animation:none}}
+.js .place:not(.near) .ph{background-image:none}
 .place>.wrap{position:relative;min-height:var(--h);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:calc(var(--dk,96px) + 24px)}
 .place .pt{font:var(--t-h3);font-weight:var(--w-med);letter-spacing:var(--t-h3-ls);max-width:26ch;text-wrap:balance;margin:0}
 .place .ps{margin:14px 0 0;max-width:46ch;opacity:.9}
@@ -923,6 +924,8 @@ main>.window.window.place{min-height:var(--h);padding:0;display:block;background
 
   const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ro.unobserve(e.target); } }), { threshold: 0, rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('[data-r]').forEach(el => ro.observe(el));
+  const place = document.getElementById('mesto');
+  if (place) { const po = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { place.classList.add('near'); po.disconnect(); } }), { rootMargin: '1200px 0px' }); po.observe(place); }
 
   const top = document.querySelector('.top'), dock = document.querySelector('.dock'), apply = document.getElementById('zayavka');
 
