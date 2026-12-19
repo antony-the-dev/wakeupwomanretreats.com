@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-0vlMJZIfSmgZTRWwQR8VgOZIc2upKWZxVFgPnlIOMk8='; style-src 'sha256-AIU/84K/USHeccP2QVF9KDqKbAmaKUMkMqy6aVRPF9o='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-0vlMJZIfSmgZTRWwQR8VgOZIc2upKWZxVFgPnlIOMk8='; style-src 'sha256-QEpOD5vQ6wNRYSsZSpaiqEXGvD6LfMNnfc/slc9gLVI='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -272,9 +272,6 @@ html.js .h5 .big .acts{margin-top:0}}
 .duo-f legend{margin-bottom:4px}
 .f>.chk.duo-c{margin:0;min-height:48px;align-items:center;font:var(--t-body);letter-spacing:0;text-transform:none;color:var(--ink-1)}
 .f>.chk.duo-c:has(:checked){color:var(--ink)}
-.duo-w{display:none;margin-top:6px}
-.duo-f:has(:checked) .duo-w{display:block}
-.duo-w .hint{margin-top:8px;font:var(--t-small);color:var(--ink-2)}
 .inc{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media (min-width:1200px){.inc{grid-template-columns:minmax(0,1fr) fit-content(50%)}}
 .inc h3,.steps h3{color:var(--ink-2);margin-bottom:14px}
@@ -881,7 +878,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
         <div class="f"><label for="c">Telegram or phone</label><input class="in" id="c" name="contact" autocomplete="tel" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="80" placeholder="@name or +44…" required aria-describedby="e-contact"><p class="err" id="e-contact"></p></div>
         <div class="f"><label for="k">Country you currently live in</label><input class="in" id="k" name="country" autocomplete="country-name" maxlength="60" placeholder="e.g. United Kingdom" required aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <fieldset class="f"><legend>When would you like to come</legend><div class="seg"><label><input type="radio" name="when" value="jan" checked>15–22&nbsp;January 2027</label><label><input type="radio" name="when" value="feb">February 2027&nbsp;— dates TBC</label></div></fieldset>
-        <fieldset class="f duo-f"><legend>Who are you coming with? <span class="opt">(optional)</span></legend><label class="chk duo-c"><input type="checkbox" name="duo" value="yes"><span>As two&nbsp;— with a friend, sister or mum</span></label><div class="duo-w"><label class="vh" for="dw">Her name or Telegram</label><input class="in" id="dw" name="duo_who" maxlength="80" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Her name or @name"><p class="hint">Each of you sends her own application.</p></div></fieldset>
+        <fieldset class="f duo-f"><legend>Who are you coming with? <span class="opt">(optional)</span></legend><label class="chk duo-c"><input type="checkbox" name="duo" value="yes"><span>As two&nbsp;— with a friend, sister or mum</span></label></fieldset>
         <div class="f"><label for="w">What’s calling you? <span class="opt">(optional)</span></label><textarea class="in" id="w" name="why" rows="3" maxlength="1000"></textarea></div>
         <div class="vh" aria-hidden="true"><label>Leave this field empty <input name="hp" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore></label></div>
         <label class="chk"><input type="checkbox" name="consent" value="yes" required aria-describedby="e-consent"><span>I agree to my data being processed to answer my application, as set out in the <a href="privacy/" target="_blank" rel="noopener">privacy&nbsp;policy</a></span></label>
