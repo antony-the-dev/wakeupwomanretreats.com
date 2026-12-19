@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-u//ukgY+Gu3SoUKNMULqf8Q9B025kAA5iDTC+X7Tpy8='; style-src 'sha256-Y044hp8U8iSZuyiBllPYQhNZBy+8a2EFisAiCcfQBbw='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-0vlMJZIfSmgZTRWwQR8VgOZIc2upKWZxVFgPnlIOMk8='; style-src 'sha256-AIU/84K/USHeccP2QVF9KDqKbAmaKUMkMqy6aVRPF9o='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -186,7 +186,6 @@ html.js .h5 .big .acts{margin-top:0}}
 [data-hero="5"] .top .mark{opacity:calc(1 - var(--t,0))}
 [data-hero="5"] .top::before{content:"";position:absolute;inset:0 0 -48px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(11,8,7,.62),rgba(11,8,7,0));opacity:calc(1 - var(--t,0));transition:opacity .4s}
 [data-hero="5"] .top.solid::before{opacity:0}
-[data-hero="5"] main>.sec:first-child{padding-top:clamp(56px,7vw,104px)}
 .sec{position:relative;padding:var(--sec) 0}
 .h2{font:var(--t-h2);letter-spacing:var(--t-h2-ls);text-wrap:balance}
 .lead{font:var(--t-lead);color:var(--ink-1);max-width:34em;text-wrap:pretty}
@@ -196,8 +195,8 @@ html.js .h5 .big .acts{margin-top:0}}
 .restore body{visibility:hidden;animation:wuw-show 0s 1s forwards}
 .restore [data-r]{transition:none!important}
 @keyframes wuw-show{to{visibility:visible}}
-.sec:not(.why)>.wrap::before{content:"";grid-column:1/-1;display:block;height:1px;margin-bottom:clamp(40px,5vw,64px);background:linear-gradient(90deg,var(--ember) 0 48px,var(--line) 48px)}
-.sec:not(.why){padding-top:calc(var(--sec) * .75)}
+.sec>.wrap::before{content:"";grid-column:1/-1;display:block;height:1px;margin-bottom:clamp(40px,5vw,64px);background:linear-gradient(90deg,var(--ember) 0 48px,var(--line) 48px)}
+.sec{padding-top:calc(var(--sec) * .75)}
 .why .eyebrow{grid-column:1/-1;margin-bottom:28px}
 .why .h2{grid-column:1/10;font:var(--t-display);letter-spacing:var(--t-display-ls)}
 .why .lead{grid-column:7/13;margin-top:clamp(36px,5vw,64px)}
@@ -492,14 +491,14 @@ button.skip{border:0;font:inherit;cursor:pointer}
 .dock .when>*{min-width:min-content}
 .dock .btn{margin-left:auto}}
 .dock .when b{font:var(--t-body);font-weight:var(--w-med);line-height:var(--lh-ui);color:var(--ink);font-variant-numeric:tabular-nums}
-.top .btn,.dock .btn,.card .btn,.price .sum .btn{-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent;background:var(--ember);color:#140E0B;
+.top .btn,.dock .btn,.card .btn,.price .sum .btn,.offer .btn{-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent;background:var(--ember);color:#140E0B;
   text-shadow:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
-.top .btn::before,.dock .btn::before,.card .btn::before,.price .sum .btn::before{background:radial-gradient(120px circle at var(--mx) var(--my),rgba(255,236,205,.75),transparent 70%)}
-.top .btn:active,.top .btn:focus-visible,.dock .btn:active,.dock .btn:focus-visible,.card .btn:active,.card .btn:focus-visible,.price .sum .btn:active,.price .sum .btn:focus-visible{color:#140E0B}
-.top .btn:focus-visible,.card .btn:focus-visible,.price .sum .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media (hover:hover){.top .btn:hover,.dock .btn:hover,.card .btn:hover,.price .sum .btn:hover{color:#140E0B;background:#ECAE6E}}
+.top .btn::before,.dock .btn::before,.card .btn::before,.price .sum .btn::before,.offer .btn::before{background:radial-gradient(120px circle at var(--mx) var(--my),rgba(255,236,205,.75),transparent 70%)}
+.top .btn:active,.top .btn:focus-visible,.dock .btn:active,.dock .btn:focus-visible,.card .btn:active,.card .btn:focus-visible,.price .sum .btn:active,.price .sum .btn:focus-visible,.offer .btn:active,.offer .btn:focus-visible{color:#140E0B}
+.top .btn:focus-visible,.card .btn:focus-visible,.price .sum .btn:focus-visible,.offer .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (hover:hover){.top .btn:hover,.dock .btn:hover,.card .btn:hover,.price .sum .btn:hover,.offer .btn:hover{color:#140E0B;background:#ECAE6E}}
 @media (prefers-contrast:more){.dock{background:#140E0B}
-.top .btn,.dock .btn,.card .btn,.price .sum .btn{background:var(--ember);color:#000;border-color:#000}}
+.top .btn,.dock .btn,.card .btn,.price .sum .btn,.offer .btn{background:var(--ember);color:#000;border-color:#000}}
 .card{--hair:rgba(243,235,225,.45);--bad:#F0907C;border-radius:2px}
 .f{gap:0;margin:0 0 30px}
 .f>label,.f>legend{color:var(--ink-2);transition:color .3s}
@@ -553,9 +552,8 @@ textarea.in{display:block;min-height:48px;resize:none;overflow:hidden}
   --base:28px;
   --gap:48px;}
 main>.sec.sec,main>.window.window{min-height:calc(var(--svh,1vh)*100);padding:calc(var(--hd) + var(--anchor)) 0 calc(var(--dk) + var(--base));display:flex;flex-direction:column}
-[data-hero="5"] main>.sec:first-child{padding-top:calc(var(--hd) + var(--anchor))}
 main>section>.wrap{flex:1 0 auto;width:100%;display:flex;flex-direction:column}
-.sec:not(.why)>.wrap::before{position:absolute;left:var(--pad);right:var(--pad);top:calc(var(--hd) - 13px);margin:0}
+.sec>.wrap::before{position:absolute;left:var(--pad);right:var(--pad);top:calc(var(--hd) - 13px);margin:0}
 .why .lead{margin-top:auto;padding-top:28px}
 .who .trio{margin-top:auto;padding-top:var(--gap)}
 .window>.wrap{justify-content:center}
@@ -597,119 +595,84 @@ html:has(form :focus),html.nosnap{scroll-snap-type:none}}}
 .in:focus::placeholder{opacity:1}
 html.autoplay{scroll-snap-type:none;scroll-behavior:auto}
 html:not(.opened) .h5 .pin{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.villa{position:relative}
-.js .villa{height:calc(var(--svh,1vh)*220)}
-@media (prefers-reduced-motion:no-preference){@supports (scroll-snap-stop:always){html.js:not(.autoplay):not(.nosnap):not(.vl-go){scroll-snap-type:y mandatory}
-.js .villa{--vl-step:100vh;--vl-step:100lvh;height:calc(var(--svh,1vh)*100 + var(--vl-step)*2)}
-.js .hero{scroll-snap-align:start}
-.js .hero::after,.js .flow::after{content:"";position:absolute;left:0;width:1px;pointer-events:none}
-.js .hero::after{bottom:0;height:1px;scroll-snap-align:end}
-.js .flow{position:relative}
-.js .flow::after{top:200vh;top:200lvh;bottom:0;scroll-snap-align:start}
-.js .vl-k{position:absolute;left:0;top:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start;scroll-snap-stop:always}
-.js .vl-k+.vl-k{top:var(--vl-step)}
-.js .vl-k+.vl-k+.vl-k{top:calc(var(--vl-step)*2)}}}
-.vl-stage{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,calc(var(--svh,1vh)*2.4),28px);padding:88px var(--pad) 64px;text-align:center}
-.js .vl-stage{position:sticky;top:0;height:calc(var(--svh,1vh)*100);padding-bottom:calc(104px + env(safe-area-inset-bottom))}
-.vl-stage::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(11,8,7,.62) 0,rgba(11,8,7,.25) 60%,rgba(11,8,7,0) 100%)}
-.vl-t .h2{font:var(--t-h3);font-weight:var(--w-med);letter-spacing:var(--t-h3-ls);margin:0}
-.vl-s{margin:8px 0 0;color:var(--ink-1)}
-.vl-arch{position:relative;width:min(86vw,460px,calc(var(--svh,1vh)*100 - 384px));min-width:180px;aspect-ratio:1;flex:none;border-radius:50% 50% 0 0/50% 50% 0 0;box-shadow:0 0 60px rgba(255,120,40,.28)}
-.vl-win{position:absolute;inset:0;overflow:hidden;border-radius:inherit;background:var(--night);-webkit-mask:linear-gradient(180deg,#000 84%,transparent);mask:linear-gradient(180deg,#000 84%,transparent)}
-.vl-win::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(227,161,94,.55);pointer-events:none}
-.vl-ph{position:absolute;inset:0;opacity:0;transition:opacity .4s ease-out}
-.vl-ph img{width:100%;height:100%;object-fit:cover}
-.vl-ph:first-child,.vl-ph.on{opacity:1}
-.js .vl-ph:first-child:not(.on){opacity:0}
-.vl-ph.flick{animation:vlflick 1.4s ease-out both}
-@keyframes vlflick{0%{opacity:0}25%{opacity:.6}40%{opacity:.45}65%{opacity:.88}100%{opacity:1}}
-.vl-glow{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 50% 100%,rgba(255,140,50,.55) 0,rgba(255,110,30,.18) 55%,rgba(255,110,30,0) 80%);opacity:.4;animation:vlbreath 3s ease-in-out infinite alternate}
-.vl-win.flick .vl-glow{animation:vlglow 1.4s ease-out both}
-@keyframes vlbreath{from{opacity:.35}to{opacity:.65}}
-@keyframes vlglow{0%{opacity:0}25%{opacity:.35}40%{opacity:.2}65%{opacity:.3}100%{opacity:.4}}
-.vl-b{display:flex;flex-direction:column;align-items:center;gap:10px}
-.vl-f{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;font:var(--t-small);color:var(--ink-1)}
-@media (max-width:900px){.vl-f{flex-direction:column;gap:2px}}
-@media (min-width:901px){.vl-f li+li::before{content:"·";margin:0 .6em;color:var(--ember)}}
-.vl-fs{display:grid}
-.vl-fs .vl-f{grid-area:1/1}
-.js .vl-f li{opacity:0;transform:translateY(10px);transition:opacity .35s ease-in,transform .35s ease-in}
-.js .vl-f.on li{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .vl-f.on li:nth-child(1){transition-delay:.25s}
-.js .vl-f.on li:nth-child(2){transition-delay:.37s}
-.js .vl-f.on li:nth-child(3){transition-delay:.49s}
-html:not(.js) .vl-f:not(:first-child){display:none}
-.vl-n{margin:0;font:var(--t-small);color:var(--ink-2);font-variant-numeric:tabular-nums;letter-spacing:.08em}
-.vl-n b{font-weight:inherit;color:var(--ink)}
-.vl-r{display:flex;align-items:center;gap:16px}
-.vl-more{font:var(--t-small);color:var(--ink-2);padding:12px 0;margin:-12px 0;text-decoration:underline;text-decoration-color:rgba(243,235,225,.3);text-underline-offset:4px;transition:color .2s}
-@media (hover:hover){.vl-more:hover{color:var(--ink)}}
-.vl-more:active{color:var(--ink)}
-html:not(.js) .vl-n{display:none}
-@media (min-width:901px){.js .vl-stage{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:clamp(32px,4vw,72px);max-width:var(--max);margin:0 auto;padding-bottom:64px;text-align:left}
-.js .vl-t{grid-column:1;justify-self:end;max-width:14em}
-.vl-t .h2{font:var(--t-h2);font-size:clamp(36px,3.3vw,52px);letter-spacing:var(--t-h2-ls);hyphens:manual;overflow-wrap:normal}
-.js .vl-arch{grid-column:2;width:min(500px,calc(var(--svh,1vh)*100 - 220px))}
-.js .vl-b{grid-column:3;align-items:flex-start;justify-self:start}
-.js .vl-f{flex-direction:column;align-items:flex-start;gap:10px;font:var(--t-body)}
-.js .vl-f li+li::before{content:none}}
-@media (prefers-reduced-motion:reduce){.js .villa{height:auto}
-.js .vl-stage{position:relative;height:auto;display:flex;padding-bottom:64px;text-align:center}
-.js .vl-ph:first-child:not(.on){opacity:1}
-.vl-ph{transition:none}
-.vl-ph.flick,.vl-glow{animation:none}
-.js .vl-f li{transition:none!important}
-.vl-n{display:none}}
 .place{position:relative;isolation:isolate}
-main>.window.window.place{min-height:calc(var(--svh,1vh)*74);padding:0;display:flex;flex-direction:column;justify-content:flex-end;background:none}
+main>.window.window.place{min-height:calc(var(--svh,1vh)*62);padding:0;display:flex;flex-direction:column;justify-content:flex-end;background:none}
 .place .ph{position:absolute;inset:0;z-index:-1;aspect-ratio:auto;border-radius:0;overflow:hidden;background:var(--night);-webkit-mask:linear-gradient(180deg,transparent 0,#000 16%,#000 86%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 16%,#000 86%,transparent 100%)}
 .place .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:mdrift 40s ease-in-out infinite alternate}
-.place .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.place .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;opacity:0;transition:opacity 1.2s ease}
 .place .ph video.on{opacity:1}
 .place .ph::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .8  0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/180px;opacity:.1;mix-blend-mode:overlay}
 .place .ph::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:none;background:linear-gradient(0deg,rgba(11,8,7,.88) 0,rgba(11,8,7,.5) 26%,rgba(11,8,7,0) 52%)}
 @keyframes mdrift{from{transform:scale(1.03) translate3d(0,0,0)}to{transform:scale(1.06) translate3d(-.8%,-.6%,0)}}
 @media (prefers-reduced-motion:reduce){.place .ph img{animation:none}
 .place .ph video{display:none}}
-.idle .vl-glow,.place.idle .ph img{animation-play-state:paused}
+.place.idle .ph img{animation-play-state:paused}
 .place>.wrap{position:relative;display:block;flex:0 0 auto;width:100%;padding-bottom:calc(var(--dk,0px) + 40px)}
 .place .pt{font:var(--t-h3);font-weight:var(--w-med);letter-spacing:var(--t-h3-ls);max-width:26ch;text-wrap:balance;margin:0}
 .place .ps{margin:14px 0 0;max-width:46ch;opacity:.9}
-@media (min-width:600px){main>.window.window.place{min-height:min(calc(var(--svh,1vh)*86),880px)}
+@media (min-width:600px){main>.window.window.place{min-height:min(calc(var(--svh,1vh)*70),720px)}
 .place .ph{-webkit-mask:linear-gradient(180deg,transparent 0,#000 10%,#000 88%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 10%,#000 88%,transparent 100%)}
 .place .ph::after{background:linear-gradient(180deg,rgba(11,8,7,.72) 0,rgba(11,8,7,0) 24%),linear-gradient(0deg,rgba(11,8,7,.84) 0,rgba(11,8,7,.44) 26%,rgba(11,8,7,0) 54%),linear-gradient(90deg,rgba(11,8,7,.5) 0,rgba(11,8,7,0) 52%)}
 .place>.wrap{padding-bottom:clamp(72px,9vw,128px)}}
-.hotel .lead{margin:20px 0 0;max-width:32ch}
-.hotel .hn{grid-template-columns:1fr;margin:28px 0 0;max-width:none}
-.hotel .hn span{color:var(--ink-1)}
-.hotel .hp{position:relative;margin:32px calc(-1*var(--pad)) 0;aspect-ratio:3/2;overflow:hidden;background:var(--night);-webkit-mask:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.hotel .h2{grid-column:1/7}
+.hotel .lead{grid-column:7/13;margin:20px 0 0;text-wrap:balance}
+.hotel .hp{position:relative;margin:32px calc(-1*var(--pad)) 0;overflow:hidden;background:var(--night);-webkit-mask:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.hotel .hp1{aspect-ratio:6/5}
+.hotel .hp2{aspect-ratio:3/2;margin-top:0}
 .hotel .hp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hotel .hp1 img{object-position:50% 74%}
 .hotel .hp::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .8  0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/180px;opacity:.1;mix-blend-mode:overlay}
-.hotel .hp::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(11,8,7,.8) 0,rgba(11,8,7,0) 42%)}
+.hotel .hp2::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(11,8,7,.8) 0,rgba(11,8,7,0) 42%)}
 .hotel .hp figcaption{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:22px;font:var(--t-small);color:var(--ink)}
-.hotel .say{margin:var(--gap,48px) 0 0;font:var(--t-h3);font-weight:var(--w-med);letter-spacing:var(--t-h3-ls);max-width:24ch;text-wrap:balance;overflow-wrap:break-word}
-.hotel .hnote{margin:16px 0 0;color:var(--ink-1);max-width:40ch;text-wrap:pretty}
-.hotel .hl{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--line-2)}
-.hotel .hl li{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.hotel .say{grid-column:1/8;margin:20px 0 0;font:var(--t-lead);color:var(--ink-1);max-width:34em;text-wrap:pretty;overflow-wrap:break-word}
+.hotel .hl{grid-column:1/-1;list-style:none;padding:0;margin:var(--gap,48px) 0 0;display:grid;gap:36px}
+.hotel .hl li{display:grid;gap:16px;align-content:start}
+.hotel .hl picture{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border-radius:2px;background:var(--night)}
+.hotel .hl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;outline:1px solid rgba(255,255,255,.1);outline-offset:-1px}
 .hotel .hl b{display:block;font:var(--t-h4);letter-spacing:var(--t-h4-ls)}
 .hotel .hl span{display:block;margin-top:4px;color:var(--ink-1);text-wrap:pretty;overflow-wrap:break-word}
-.hotel .hl picture,.hotel .hl img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:2px;background:var(--night)}
-.hotel .hl img{outline:1px solid rgba(255,255,255,.1);outline-offset:-1px}
-.hotel .hcr{margin:20px 0 0;font:var(--t-small);color:var(--ink-2)}
-.hotel .hcr a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.offer{grid-column:1/-1;display:grid;margin-top:var(--gap,48px);padding-top:28px;border-top:1px solid var(--line-2)}
+.of-in{color:var(--ink-1)}
+.of-p{margin-top:8px;color:var(--ink-1);font-variant-numeric:tabular-nums;text-wrap:balance}
+.of-p b{font:var(--t-h3);letter-spacing:var(--t-h3-ls);color:var(--ink)}
+.of-a{margin-top:24px}
+.offer .btn{width:100%}
+.offer .dm{margin-top:18px;font:var(--t-small);color:var(--ink-2)}
+.offer .dm a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;display:inline-block;padding:12px 0;margin:-12px 0}
 @media (min-width:600px){.hotel .hp{margin-inline:0;border-radius:2px;-webkit-mask:none;mask:none}
-.hotel .hp::after{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
-.hotel .hp figcaption{left:20px;right:20px;bottom:16px}}
-@media (min-width:901px){.hotel .hh{grid-column:1/6;position:sticky;top:120px;align-self:start}
-.hotel .hb{grid-column:7/13}
-.hotel .hp{margin-top:40px}
-.hotel .say{margin-top:0}
-.hotel .hl li{grid-template-columns:minmax(0,1fr) 140px;gap:32px;padding:24px 0}}
-@media (max-width:900px){.hotel .hh,.hotel .hb{grid-column:1/-1}}
-@media (max-width:599px){main>.sec.sec.hotel{min-height:0;padding-top:20px}
-.sec.hotel:not(.why)>.wrap::before{display:none}
-main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
-.place>.wrap{padding-bottom:calc(var(--dk,0px) + 16px)}}
+.hotel .hp::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.hotel .hp figcaption{left:20px;right:20px;bottom:16px}
+.hotel .hp2{margin-top:clamp(16px,2.4vw,32px)}
+.hotel .hl li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,2.4vw,32px);align-items:center}
+.offer .btn{width:auto;min-width:280px}}
+@media (min-width:901px){.hotel .lead{margin:0;align-self:end}
+.hotel .hp,.hotel .hp2{margin-top:clamp(40px,5vw,64px)}
+.hotel .hp1{grid-column:1/8;aspect-ratio:auto;height:clamp(380px,40vw,560px)}
+.hotel .hp2{grid-column:8/13;aspect-ratio:auto}
+.hotel .say{margin-top:24px}
+.hotel .hl{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:clamp(48px,5vw,72px)}
+.hotel .hl li{grid-template-columns:1fr;gap:18px;align-items:start}
+.offer{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.4vw,32px);align-items:center;margin-top:clamp(48px,5vw,72px);padding-top:36px}
+.of-in,.of-p{grid-column:1/8}
+.of-in{grid-row:1}
+.of-p{grid-row:2}
+.of-a{grid-column:8/13;grid-row:1/3;margin-top:0}
+.offer .btn{width:100%}
+.offer .dm{text-align:center}}
+@media (max-width:340px){.of-p b{font-size:22px}}
+@media (max-width:599px){main>.sec.sec.hotel{min-height:0;padding-top:20px;padding-bottom:var(--base)}
+.sec.hotel>.wrap::before{display:none}
+main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
+.place>.wrap{padding-bottom:calc(var(--dk,0px) + 16px)}
+.hotel .hl{gap:28px}
+.place .ph{-webkit-mask:linear-gradient(180deg,transparent 0,#000 16%);mask:linear-gradient(180deg,transparent 0,#000 16%)}
+.place .ph::after{background:linear-gradient(0deg,#0B0807 0,rgba(11,8,7,.62) 22%,rgba(11,8,7,0) 52%)}
+.sec.hotel{isolation:isolate}
+.sec.hotel::before{content:"";position:absolute;inset:0 0 auto;height:200px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#0B0807 0,#0B0807 30%,rgba(11,8,7,0))}
+.hotel .hp1{-webkit-mask:linear-gradient(180deg,transparent 0,#000 30%,#000 88%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 30%,#000 88%,transparent 100%)}
+.hotel .hl li:nth-child(n+2){grid-template-columns:clamp(104px,34vw,128px) minmax(0,1fr);gap:16px;align-items:start}
+.hotel .hl li:nth-child(n+2) picture{aspect-ratio:1}
+.hotel .hl li:nth-child(n+2) b{margin-top:-3px}}
 .nums{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 20px;margin:0 0 36px;padding:0;list-style:none}
 .nums li{border-top:1px solid rgba(243,235,225,.18);padding-top:12px}
 .nums b{display:block;font:var(--t-h4);font-weight:var(--w-med)}
@@ -754,26 +717,51 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   </div>
 </section>
 
-<div class="flow">
 <main id="main" tabindex="-1">
 
-<section class="villa" id="vila" data-shade=".4" aria-labelledby="sv">
-  <i class="vl-k" aria-hidden="true"></i><i class="vl-k" aria-hidden="true"></i><i class="vl-k" aria-hidden="true"></i>
-  <div class="vl-stage">
-    <div class="vl-t">
-      <h2 class="h2" id="sv">A villa just for us.</h2>
-      <p class="vl-s">Talpe, in the south of Sri Lanka. No other guests.</p>
+<section class="window place" id="mesto" data-sk="mesto" data-shade=".9" aria-label="Where it happens">
+  <div class="ph"><picture><source media="(max-width:599px)" type="image/avif" srcset="../a/mesto-m.avif"><source media="(max-width:599px)" type="image/webp" srcset="../a/mesto-m.webp"><source type="image/avif" srcset="../a/mesto-hd.avif"><img src="../a/mesto-hd.webp" alt="Beach with boats and palm trees, seen from a drone" width="1280" height="720" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="wrap">
+    <p class="pt" data-r>Talpe. The south coast of Sri Lanka.</p>
+    <p class="ps" data-r>We’ll stay by the ocean.</p>
+  </div>
+</section>
+
+<section class="sec hotel" id="dim" data-sk="dim" data-shade=".9" aria-labelledby="s5h">
+  <div class="wrap grid">
+    <h2 class="h2" id="s5h" data-r>A villa just for us.</h2>
+    <p class="lead" data-r>About 10&nbsp;km from Galle. No&nbsp;other guests.</p>
+    <figure class="hp hp1" data-r><picture><source type="image/avif" srcset="../a/vl-1-640.avif 640w, ../a/vl-1-960.avif 960w" sizes="(max-width:900px) 100vw, 52vw"><img src="../a/vl-1-640.webp" srcset="../a/vl-1-640.webp 640w, ../a/vl-1-960.webp 960w" sizes="(max-width:900px) 100vw, 52vw" width="960" height="960" alt="The villa at dusk: lit windows, arches and columns" loading="lazy" decoding="async"></picture></figure>
+    <figure class="hp hp2" data-r><picture><source type="image/avif" srcset="../a/vl-yard-800.avif 800w, ../a/vl-yard-1200.avif 1200w" sizes="(max-width:900px) 100vw, 60vw"><img src="../a/vl-yard-800.webp" srcset="../a/vl-yard-800.webp 800w, ../a/vl-yard-1200.webp 1200w" sizes="(max-width:900px) 100vw, 60vw" alt="The pool in the villa’s inner courtyard, between columns" width="1200" height="800" loading="lazy" decoding="async"></picture><figcaption>A courtyard pool at&nbsp;the heart of the house</figcaption></figure>
+    <p class="say" data-r>A colonial-style villa: columns, arches, timber doors, blue&#8209;green shutters.</p>
+    <ul class="hl">
+      <li data-r><picture><source type="image/avif" srcset="../a/vl-2-640.avif 640w, ../a/vl-2-960.avif 960w" sizes="(max-width:599px) 92vw, (max-width:900px) 38vw, 30vw"><img src="../a/vl-2-640.webp" srcset="../a/vl-2-640.webp 640w, ../a/vl-2-960.webp 960w" sizes="(max-width:599px) 92vw, (max-width:900px) 38vw, 30vw" alt="A bedroom with a four-poster bed and a door to a leafy balcony" width="960" height="960" loading="lazy" decoding="async"></picture><div><b>Bedrooms</b><span>Every woman has her own bed. Air&nbsp;conditioning, en-suite bathrooms</span></div></li>
+      <li data-r><picture><source type="image/avif" srcset="../a/vl-sea.avif"><img src="../a/vl-sea.webp" alt="A terrace with an ocean view" width="480" height="480" loading="lazy" decoding="async"></picture><div><b>Ocean</b><span>An upstairs terrace with an ocean view; the beach is a&nbsp;few steps away</span></div></li>
+      <li data-r><picture><source type="image/avif" srcset="../a/vl-lounge.avif"><img src="../a/vl-lounge.webp" alt="The villa’s living room with a sofa and cane armchairs" width="480" height="480" loading="lazy" decoding="async"></picture><div><b>Together</b><span>Shared living rooms for the whole group and quiet corners to be on your own. The house has staff and Wi&#8209;Fi</span></div></li>
+    </ul>
+    <div class="offer" data-r>
+      <p class="of-in">15–22&nbsp;January&nbsp;· programme, breakfast and dinner, transfers</p>
+      <p class="of-p"><b>$2,990</b>&nbsp;· two of you: $2,840&nbsp;each</p>
+      <div class="of-a">
+        <a class="btn" href="#zayavka">Apply</a>
+        <p class="dm">Want to talk first? <a href="https://www.instagram.com/wakeupwoman.retreats/"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="17.1" cy="6.9" r=".95" fill="currentColor"/></svg>Message us on&nbsp;Instagram</a></p>
+      </div>
     </div>
-    <div class="vl-arch"><div class="vl-win">
-      <picture class="vl-ph"><source type="image/avif" srcset="../a/vl-1-640.avif 640w, ../a/vl-1-960.avif 960w" sizes="(max-width:900px) 84vw, 440px"><img src="../a/vl-1-640.webp" srcset="../a/vl-1-640.webp 640w, ../a/vl-1-960.webp 960w" sizes="(max-width:900px) 84vw, 440px" width="640" height="640" alt="The villa at dusk: lit windows, arches and columns" loading="lazy" decoding="async"></picture>
-      <picture class="vl-ph"><source type="image/avif" srcset="../a/vl-2-640.avif 640w, ../a/vl-2-960.avif 960w" sizes="(max-width:900px) 84vw, 440px"><img src="../a/vl-2-640.webp" srcset="../a/vl-2-640.webp 640w, ../a/vl-2-960.webp 960w" sizes="(max-width:900px) 84vw, 440px" width="640" height="640" alt="A bedroom with a four-poster bed and a door to a leafy balcony" loading="lazy" decoding="async"></picture>
-      <picture class="vl-ph"><source type="image/avif" srcset="../a/vl-3-640.avif 640w, ../a/vl-3-960.avif 960w" sizes="(max-width:900px) 84vw, 440px"><img src="../a/vl-3-640.webp" srcset="../a/vl-3-640.webp 640w, ../a/vl-3-960.webp 960w" sizes="(max-width:900px) 84vw, 440px" width="640" height="640" alt="Palm trees over the ocean in the south of Sri Lanka" loading="lazy" decoding="async"></picture>
-      <i class="vl-glow" aria-hidden="true"></i>
-    </div></div>
-    <div class="vl-b">
-      <div class="vl-fs"><ul class="vl-f on"><li>Our own private villa</li><li>Staff who look after the house</li><li>A private courtyard pool</li></ul><ul class="vl-f"><li>An ocean-view terrace</li><li>Breakfast and dinner included</li><li>Airport transfers both ways</li></ul><ul class="vl-f"><li>The beach a few steps away</li><li>Morning meditation and gentle yoga</li><li>A night on the beach in the programme</li></ul></div>
-      <div class="vl-r"><p class="vl-n" aria-hidden="true"><b>01</b> / 03</p><a class="vl-more" href="#dim">Villa details&nbsp;↓</a></div>
-    </div>
+  </div>
+</section>
+
+<section class="sec hosts" data-shade=".88" aria-labelledby="s4">
+  <div class="wrap grid">
+    <div class="hin">
+    <h2 class="h2" id="s4" data-r>Meeting yourself&nbsp;— without fear, with&nbsp;curiosity</h2>
+    <p class="lead" data-r>There are no ‘client’ and ‘therapist’ roles here&nbsp;— just a space where you can take off the mask you’ve worn for years and see who lives underneath.</p></div>
+    <article class="host" data-r><div class="ph"><picture><source type="image/avif" srcset="../a/host-alina-s-720.avif 720w, ../a/host-alina-s-1200.avif 1000w" sizes="(max-width:599px) 92vw, 38vw"><img src="../a/host-alina-s-720.webp" srcset="../a/host-alina-s-720.webp 720w, ../a/host-alina-s-1200.webp 1000w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Alina" loading="lazy" decoding="async"></picture></div><h3>I’m Alina</h3><p>Steeped in misty Jungian thought, Eastern Buddhist culture and the Himalayas. Grounded by schema therapy, Gestalt and wandering the world with a rucksack on my back.</p><p class="cred">Master’s in clinical psychology, now in the second stage of training in clinical psychology within the Gestalt approach. I’ve taken an introductory course in sexology. I work under supervision.</p></article>
+    <article class="host" data-r><div class="ph"><img src="../a/host-polina-s-720.webp" srcset="../a/host-polina-s-720.webp 720w, ../a/host-polina-s-1200.webp 800w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Polina" loading="lazy" decoding="async"></div><h3>I’m Polina</h3><p>One day I realised that all my journeys had been leading to just one, the most important of all&nbsp;— the journey to myself. And the most interesting thing that can happen to you is you.</p><p class="cred">Actress, director, writer. Graduate of the Karpenko-Kary Kyiv National University of Theatre, Cinema and Television. Explorer of everything under the sun.</p></article>
+    <ul class="pillars">
+      <li data-r><b>Theatre</b><p>knows how to show the truth through fiction.</p></li>
+      <li data-r><b>Psychology</b><p>knows how to see the truth beneath&nbsp;the&nbsp;mask.</p></li>
+      <li data-r><b>Spirituality</b><p>knows how to feel the truth beyond what can be seen.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -797,21 +785,6 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
 <section class="window" data-shade=".74" aria-label="Our promise">
   <div class="wrap">
     <blockquote data-r><span class="dim">We don’t promise that after the retreat you’ll become ‘the best version of yourself’.</span> We promise a space where you can finally just be yourself&nbsp;— and meet other women not as rivals or as sisters in suffering, but as women who also breathe, also hurt, and also want to live loudly and for real.<cite>Alina and Polina, retreat hosts</cite></blockquote>
-  </div>
-</section>
-
-<section class="sec hosts" data-shade=".88" aria-labelledby="s4">
-  <div class="wrap grid">
-    <div class="hin">
-    <h2 class="h2" id="s4" data-r>Meeting yourself&nbsp;— without fear, with&nbsp;curiosity</h2>
-    <p class="lead" data-r>There are no ‘client’ and ‘therapist’ roles here&nbsp;— just a space where you can take off the mask you’ve worn for years and see who lives underneath.</p></div>
-    <article class="host" data-r><div class="ph"><picture><source type="image/avif" srcset="../a/host-alina-s-720.avif 720w, ../a/host-alina-s-1200.avif 1000w" sizes="(max-width:599px) 92vw, 38vw"><img src="../a/host-alina-s-720.webp" srcset="../a/host-alina-s-720.webp 720w, ../a/host-alina-s-1200.webp 1000w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Alina" loading="lazy" decoding="async"></picture></div><h3>I’m Alina</h3><p>Steeped in misty Jungian thought, Eastern Buddhist culture and the Himalayas. Grounded by schema therapy, Gestalt and wandering the world with a rucksack on my back.</p><p class="cred">Master’s in clinical psychology, now in the second stage of training in clinical psychology within the Gestalt approach. I’ve taken an introductory course in sexology. I work under supervision.</p></article>
-    <article class="host" data-r><div class="ph"><img src="../a/host-polina-s-720.webp" srcset="../a/host-polina-s-720.webp 720w, ../a/host-polina-s-1200.webp 800w" sizes="(max-width:599px) 92vw, 38vw" width="720" height="900" alt="Polina" loading="lazy" decoding="async"></div><h3>I’m Polina</h3><p>One day I realised that all my journeys had been leading to just one, the most important of all&nbsp;— the journey to myself. And the most interesting thing that can happen to you is you.</p><p class="cred">Actress, director, writer. Graduate of the Karpenko-Kary Kyiv National University of Theatre, Cinema and Television. Explorer of everything under the sun.</p></article>
-    <ul class="pillars">
-      <li data-r><b>Theatre</b><p>knows how to show the truth through fiction.</p></li>
-      <li data-r><b>Psychology</b><p>knows how to see the truth beneath&nbsp;the&nbsp;mask.</p></li>
-      <li data-r><b>Spirituality</b><p>knows how to feel the truth beyond what can be seen.</p></li>
-    </ul>
   </div>
 </section>
 
@@ -847,33 +820,6 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
       <li class="day" data-r><span class="n">07 <small>22.01</small></span><span class="t">Until we meet again</span><span class="ev none">Breakfast and departure</span></li>
     </ol>
     <p class="note" data-r>Evening activities may swap days, depending on the weather and how the group is feeling.</p>
-  </div>
-</section>
-
-<section class="window place" id="mesto" data-shade=".9" aria-label="Where it happens">
-  <div class="ph"><picture><source media="(max-width:599px)" type="image/avif" srcset="../a/mesto-m.avif"><source media="(max-width:599px)" type="image/webp" srcset="../a/mesto-m.webp"><source type="image/avif" srcset="../a/mesto-hd.avif"><img src="../a/mesto-hd.webp" alt="Beach with boats and palm trees, seen from a drone" width="1280" height="720" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
-  <div class="wrap">
-    <p class="pt" data-r>Talpe. The south coast of Sri Lanka.</p>
-    <p class="ps" data-r>We’ll stay by the ocean.</p>
-  </div>
-</section>
-
-<section class="sec hotel" id="dim" data-shade=".9" aria-labelledby="s5h">
-  <div class="wrap grid">
-    <div class="hh" data-r>
-      <h2 class="h2" id="s5h">A home for the&nbsp;week</h2>
-      <figure class="hp"><picture><source type="image/avif" srcset="../a/vl-yard-800.avif 800w, ../a/vl-yard-1200.avif 1200w" sizes="(max-width:900px) 100vw, 40vw"><img src="../a/vl-yard-800.webp" srcset="../a/vl-yard-800.webp 800w, ../a/vl-yard-1200.webp 1200w" sizes="(max-width:900px) 100vw, 40vw" alt="The pool in the villa’s inner courtyard, between columns" width="1200" height="800" loading="lazy" decoding="async"></picture><figcaption>A courtyard pool at&nbsp;the heart of the house</figcaption></figure>
-    </div>
-    <div class="hb" data-r>
-      <p class="say">A colonial-style villa: columns, arches, timber doors, blue&#8209;green shutters.</p>
-      <p class="hnote">The villa is entirely ours: there will be no other guests.</p>
-      <ul class="hl">
-        <li><div><b>Bedrooms</b><span>Every woman has her own bed. Air conditioning, en-suite bathrooms</span></div><picture><source type="image/avif" srcset="../a/vl-bed.avif"><img src="../a/vl-bed.webp" alt="A four-poster bedroom seen through the bathroom doors" width="480" height="480" loading="lazy" decoding="async"></picture></li>
-        <li><div><b>Ocean</b><span>An upstairs terrace with an ocean view; the beach is a&nbsp;few steps away</span></div><picture><source type="image/avif" srcset="../a/vl-sea.avif"><img src="../a/vl-sea.webp" alt="A terrace with an ocean view" width="480" height="480" loading="lazy" decoding="async"></picture></li>
-        <li><div><b>Together</b><span>Shared living rooms for the whole group and quiet corners to be on your own. The house has staff and Wi&#8209;Fi</span></div><picture><source type="image/avif" srcset="../a/vl-lounge.avif"><img src="../a/vl-lounge.webp" alt="The villa’s living room with a sofa and cane armchairs" width="480" height="480" loading="lazy" decoding="async"></picture></li>
-      </ul>
-      <p class="hcr">Talpe is about 10&nbsp;km east of Galle.</p>
-    </div>
   </div>
 </section>
 
@@ -965,7 +911,6 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
     <p class="links"><a href="https://www.instagram.com/wakeupwoman.retreats/"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="17.1" cy="6.9" r=".95" fill="currentColor"/></svg>Instagram</a><a href="mailto:wakeupwomanretreats@gmail.com"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>wakeupwomanretreats@gmail.com</a><a href="../sri-lanka-in-january/">Sri Lanka in January</a><a href="../sri-lanka-eta/">Sri Lanka visa (ETA)</a><a href="terms/">Terms of participation</a><a href="terms/#skasuvannya">Cancellations and refunds</a><a href="privacy/">Privacy</a><button type="button" data-vtoggle>Pause background video</button></p>
   </div>
 </footer>
-</div>
 
 <div class="dock" aria-hidden="true"><span class="when"><small>15–22&nbsp;January 2027</small><b>$2,990</b></span><a class="btn sm" href="#zayavka" tabindex="-1">Apply</a></div>
 
@@ -1001,9 +946,9 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   if (d.classList.contains('restore')) { getComputedStyle(document.body).opacity; requestAnimationFrame(() => d.classList.remove('restore')); }
 
   const lite = !!video.dataset.lite;
-  let stopped = reduce || lite, hush = false, resume = () => {};
+  let stopped = reduce || lite, hush = false, resume = () => {}, droneSync = () => {};
   const vt = document.querySelectorAll('[data-vtoggle]');
-  const setV = s => { stopped = s; if (!s && video.dataset.lite) { video.innerHTML = video.dataset.lite; delete video.dataset.lite; video.load(); } if (s) video.pause(); else video.play().catch(() => {}); vt.forEach(b => { b.textContent = s ? 'Play background video' : 'Pause background video'; }); };
+  const setV = s => { stopped = s; if (!s && video.dataset.lite) { video.innerHTML = video.dataset.lite; delete video.dataset.lite; video.load(); } if (s) video.pause(); else video.play().catch(() => {}); vt.forEach(b => { b.textContent = s ? 'Play background video' : 'Pause background video'; }); droneSync(s); };
   vt.forEach(b => b.addEventListener('click', () => setV(!stopped)));
   const fireBox = document.querySelector('.fire');
   const still = () => fireBox.classList.add('still', 'lit');
@@ -1065,7 +1010,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   if (!stored && (shown || reduce)) setLum(2);
   if (!stored && !shown && !reduce) {
     const top = document.querySelector('.top');
-    const intro = () => { if (shown || !top.classList.contains('solid') || curZone === heroEl) return; shown = true;
+    const intro = () => { if (shown || !top.classList.contains('solid') || curZone === heroEl || (curZone && (curZone.id === 'mesto' || curZone.id === 'dim'))) return; shown = true;
       try { sessionStorage.setItem('wuw-lum-shown', '1'); } catch (e) {}
       setTimeout(() => { bar.classList.add('on'); fireEl.classList.add('live'); const t0 = performance.now();
         const step = t => { const k = Math.min(1, (t - t0) / 750), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
@@ -1079,23 +1024,35 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ro.unobserve(e.target); } }), { threshold: 0, rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('[data-r]').forEach(el => ro.observe(el));
   const idle = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('idle', !e.isIntersecting)), { rootMargin: '200px 0px' });
-  document.querySelectorAll('#vila, #mesto').forEach(el => idle.observe(el));
-
-  (() => { const sec = document.getElementById('mesto'), v = sec && sec.querySelector('video'); if (!v) return;
-    const c = navigator.connection; if ((c && c.saveData) || matchMedia('(prefers-reduced-motion:reduce)').matches) { v.remove(); return; }
-    const m = matchMedia('(max-width:599px)').matches ? 'm' : 'hd', hevc = v.canPlayType('video/mp4; codecs="hvc1.1.6.L93.B0"');
-    let loaded = false;
-    new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { if (!loaded) { loaded = true; v.src = '../a/mesto-' + m + (hevc ? '.hevc' : '.h264') + '.mp4'; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); } v.play().catch(() => {}); }
-      else if (loaded) v.pause();
-    }), { rootMargin: '600px 0px' }).observe(sec);
-  })();
+  document.querySelectorAll('#mesto').forEach(el => idle.observe(el));
 
   const top = document.querySelector('.top'), dock = document.querySelector('.dock'), apply = document.getElementById('zayavka');
 
   const seen = new Set(); let applyIn = false, dockShown = null, heroReady = false;
   const dio = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); applyIn = seen.size > 0; tick(); }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
-  [apply, document.querySelector('#tsina .btn'), document.querySelector('.foot')].forEach(el => el && dio.observe(el));
+  [apply, document.querySelector('#tsina .btn'), document.querySelector('#dim .offer'), document.querySelector('.foot')].forEach(el => el && dio.observe(el));
+
+  (() => { const sec = document.getElementById('mesto'), v = sec && sec.querySelector('video'); if (!v) return;
+    const c = navigator.connection; if ((c && c.saveData) || reduce) { v.remove(); return; }
+    const m = matchMedia('(max-width:599px)').matches ? 'm' : 'hd', hevc = v.canPlayType('video/mp4; codecs="hvc1.1.6.L93.B0"');
+    let inView = false, loaded = false, dead = false, blocked = false;
+    droneSync = byUser => {
+      if (dead) return;
+      if (byUser !== undefined) blocked = false;
+      if (!inView || stopped || document.hidden) { if (loaded && !v.paused) v.pause(); return; }
+      if (!loaded) {
+        if (hero === '5' && (!heroReady || d.classList.contains('autoplay'))) return;
+        loaded = true; v.src = '../a/mesto-' + m + (hevc ? '.hevc' : '.h264') + '.mp4';
+        v.addEventListener('playing', () => v.classList.add('on'), { once: true });
+      }
+      if (v.paused && !blocked) v.play().catch(e => { if (e && e.name === 'NotAllowedError') blocked = true; });
+    };
+
+    v.addEventListener('webkitbeginfullscreen', () => { dead = true; try { v.webkitExitFullscreen(); } catch (e) {} setTimeout(() => { try { v.webkitExitFullscreen(); } catch (e) {} }, 400); v.pause(); v.classList.remove('on'); });
+    v.addEventListener('error', () => { if (loaded) { dead = true; v.classList.remove('on'); } });
+    new IntersectionObserver(es => es.forEach(e => { inView = e.isIntersecting; if (inView) blocked = false; droneSync(); })).observe(sec);
+    document.addEventListener('visibilitychange', () => droneSync());
+  })();
   new IntersectionObserver(es => es.forEach(e => document.documentElement.classList.toggle('nosnap', e.isIntersecting)), { rootMargin: '0px 0px 0px 0px' }).observe(apply);
 
   const applyCard = apply.querySelector('.card');
@@ -1212,7 +1169,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   if (price) new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) one('p'); }), { threshold: .25 }).observe(price);
   let deep = '';
   const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const k = e.target.dataset.sk; deep = k; one('s', k); } }), { rootMargin: '0px 0px -50% 0px' });
-  document.querySelectorAll('main > section:not(.hero)').forEach(el => { const k = el.classList.contains('sec') ? el.classList[1] : el.classList[0]; if (k) { el.dataset.sk = k; seen.observe(el); } });
+  document.querySelectorAll('main > section:not(.hero)').forEach(el => { const k = el.dataset.sk || (el.classList.contains('sec') ? el.classList[1] : el.classList[0]); if (k) { el.dataset.sk = k; seen.observe(el); } });
   form.addEventListener('focusin', () => one('f'));
   document.querySelectorAll('.tg a').forEach((a, i) => a.addEventListener('click', () => ping('t', i ? 'polina' : 'alina')));
   document.querySelectorAll('.faq details').forEach(el => el.addEventListener('toggle', () => { if (el.open) ping('q', el.querySelector('summary').textContent.trim().slice(0, 80)); }));
@@ -1339,7 +1296,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
     const yAt = q => heroEl.offsetTop + q * (heroEl.offsetHeight - (pin.offsetHeight || innerHeight));
     const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
     let fast = false, byAuto = false, playing = false, holding = false, quiet = 0, quietMax = 0, ty = null, segs = null, si = 0, t0 = 0, rushed = false, lastWheel = 0;
-    const inHero = () => scrollY >= heroEl.offsetTop - 2 && scrollY < yAt(END) - 4;
+    const inHero = () => scrollY >= heroEl.offsetTop - 2 && scrollY < (seen() ? yAt(OPEN) : yAt(END)) - 4;
     const seen = () => { try { return sessionStorage.getItem('wuw-ritual-seen') === '1'; } catch (e) { return false; } };
     const markSeen = () => { try { sessionStorage.setItem('wuw-ritual-seen', '1'); } catch (e) {} };
     const openNow = () => {
@@ -1422,86 +1379,12 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*74),520px)}
   } else if (hero === '5') { d.classList.add('opened'); heroEl.querySelector('.big').inert = false; heroReady = true; tick(); }
 
   let queued = false;
-  const onScroll = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; tick(); ritual(); }); };
+  const onScroll = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; tick(); ritual(); droneSync(); }); };
   addEventListener('scroll', onScroll, { passive: true });
 
   const touch = matchMedia('(pointer:coarse)').matches; let lastW = innerWidth;
   addEventListener('resize', () => { if (touch && innerWidth === lastW) return; lastW = innerWidth; fitNum(); heroEnd = null; lastP.reset(); tick(); ritual(); });
   tick(); ritual();
-
-  (() => {
-    const v = document.querySelector('.villa');
-    if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const ph = [...v.querySelectorAll('.vl-ph')], win = v.querySelector('.vl-win'), num = v.querySelector('.vl-n b');
-    const fs = [...v.querySelectorAll('.vl-f')], stage = v.querySelector('.vl-stage');
-    let cur = -1, queued = false;
-    ph.forEach(p => p.addEventListener('animationend', () => p.classList.remove('flick')));
-    win.addEventListener('animationend', e => { if (e.target === win.querySelector('.vl-glow')) win.classList.remove('flick'); });
-    const show = i => {
-      if (i === cur) return;
-      ph.forEach((p, k) => { p.classList.toggle('on', k === i); if (k !== i) p.classList.remove('flick'); });
-      win.classList.remove('flick'); void win.offsetWidth; win.classList.add('flick'); ph[i].classList.add('flick');
-      fs.forEach((f, k) => f.classList.toggle('on', k === i));
-      num.textContent = String(i + 1).padStart(2, '0'); cur = i;
-    };
-    const update = () => {
-      queued = false;
-      const r = v.getBoundingClientRect(), span = r.height - stage.offsetHeight;
-      if (r.top > innerHeight * .6 || r.bottom < 0) { if (r.top > innerHeight) { cur = -1; ph.forEach(p => p.classList.remove('on', 'flick')); fs.forEach((f, k) => f.classList.toggle('on', !k)); } return; }
-      const p = span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 0;
-      show(Math.round(p * (ph.length - 1)));
-    };
-    addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
-    addEventListener('resize', update);
-    update();
-
-    if (!(window.CSS && CSS.supports('scroll-snap-stop', 'always'))) return;
-    const root = document.documentElement, ks = [...v.querySelectorAll('.vl-k')];
-    let raf = 0, held = false, side = 0, lastT = 0, lastD = 0, stepT = 0;
-
-    const stops = y => { const s = ks.map(k => Math.round(k.getBoundingClientRect().top + y)); return [s[0] - innerHeight, ...s]; };
-    const sideAt = y => { const s = stops(y); return y < s[0] - 1 ? -1 : y > s[s.length - 1] + 1 ? 1 : 0; };
-    const target = (y, dy, from) => {
-      const s = stops(y), h = s[0], a = s[1], b = s[s.length - 1];
-      if (dy > 0) { if (y >= b - 1) return null; if (y < h - 1) return y + dy >= h ? a : null; return from < 0 ? a : s.find(q => q > y + 1); }
-      if (y <= h + 1) return null; if (y > b + 1) return y + dy <= b ? b : null; return from > 0 ? b : s.reverse().find(q => q < y - 1);
-    };
-    const go = y => {
-      const y0 = scrollY, t0 = performance.now(), dur = Math.min(520, 520 * Math.abs(y - y0) / innerHeight);
-      stepT = t0;
-      if (dur < 16) { scrollTo({ top: y, behavior: 'instant' }); return; }
-      root.classList.add('vl-go');
-      const f = now => {
-        const x = Math.min(1, (now - t0) / Math.max(160, dur));
-        scrollTo({ top: y0 + (y - y0) * (1 - Math.pow(1 - x, 3)), behavior: 'instant' });
-        if (x < 1) raf = requestAnimationFrame(f); else { raf = 0; root.classList.remove('vl-go'); }
-      };
-      raf = requestAnimationFrame(f);
-    };
-    addEventListener('wheel', e => {
-      if (e.ctrlKey || !e.deltaY) return;
-      const now = performance.now(), dy = e.deltaY * (e.deltaMode ? 40 : 1), ad = Math.abs(dy);
-
-      const fresh = now - lastT > 140 || (now - stepT > 650 && (ad > lastD * 1.5 + 8 || (ad >= 80 && ad >= lastD)));
-      lastT = now; lastD = ad;
-      if (fresh) side = sideAt(scrollY);
-      if (e.defaultPrevented || root.classList.contains('autoplay')) return;
-      if (raf || (held && !fresh)) { e.preventDefault(); return; }
-      const t = target(scrollY, dy, side);
-      held = t != null;
-      if (held) { e.preventDefault(); go(t); }
-    }, { passive: false });
-    addEventListener('keydown', e => {
-      if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input,textarea,select,[role=slider]')) return;
-      const space = (e.key === ' ' || e.key === 'Spacebar') && !e.target.closest('a,button');
-      const dir = e.key === 'ArrowDown' || e.key === 'PageDown' || (space && !e.shiftKey) ? 1 : e.key === 'ArrowUp' || e.key === 'PageUp' || (space && e.shiftKey) ? -1 : 0;
-      if (!dir) return;
-      const t = raf ? 0 : target(scrollY, dir * (e.key.startsWith('Arrow') ? 40 : innerHeight * .9), sideAt(scrollY));
-      if (t == null) return;
-      e.preventDefault();
-      if (!raf) go(t);
-    });
-  })();
 })();
 </script>
 </body>
