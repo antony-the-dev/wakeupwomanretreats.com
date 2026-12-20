@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5" data-lens="d">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-IN8ikqTBOs9EDak48YH809Bz75Evkm/YmY4Nit7sZvE=' 'sha256-ti8BuEw4VH/sghufw/uKjpV8p98RhAuODtJfW/WZaAg=' 'sha256-DalsFKeTRz4SLtOn5s2DvMvb9kyWyX3+53hXr6npFaM='; style-src 'sha256-3wgdyuvwpLGQrd/rQUdpK5gm9V0LIL6r17BqNXHOEZ4='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-IN8ikqTBOs9EDak48YH809Bz75Evkm/YmY4Nit7sZvE=' 'sha256-ti8BuEw4VH/sghufw/uKjpV8p98RhAuODtJfW/WZaAg=' 'sha256-DalsFKeTRz4SLtOn5s2DvMvb9kyWyX3+53hXr6npFaM='; style-src 'sha256-CRmka+DOEw3ZiQmOzF/5QJungjJ+Y99snk74pSbDf0A='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -413,7 +413,7 @@ textarea.in{min-height:96px;resize:vertical}
 .price .btn{width:100%}
 .price .sum{position:static}
 .day .n{order:0}
-.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 18px;border-radius:999px;border:1px solid var(--line);background:rgba(16,11,9,.78);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);transform:translateY(calc(100% + 12px + env(safe-area-inset-bottom)));transition:transform .5s var(--ease),visibility 0s .5s;visibility:hidden}
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 24px;border-radius:999px;border:1px solid var(--line);background:rgba(16,11,9,.78);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);transform:translateY(calc(100% + 12px + env(safe-area-inset-bottom)));transition:transform .5s var(--ease),visibility 0s .5s;visibility:hidden}
 .dock.show{transform:none;visibility:visible;transition-delay:0s}
 .dock>span{color:var(--ink-2)}
 .dock>.btn{flex:none}}
@@ -493,7 +493,7 @@ button.skip{border:0;font:inherit;cursor:pointer}
 @media (max-width:480px){.seg{grid-template-columns:1fr}
 .card{padding:28px 20px 24px}}
 .dock>.btn.sm{min-height:48px}
-@media (max-width:380px){.dock{left:8px;right:8px;gap:8px;padding-left:14px}
+@media (max-width:380px){.dock{left:8px;right:8px;gap:8px;padding-left:22px}
 .dock>span{white-space:nowrap}
 .dock>.btn{padding:0 14px}}
 @media (max-width:900px){.h5 .facts{margin-inline:-12px}}
@@ -741,7 +741,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
 .lensdefs{position:absolute;width:0;height:0;overflow:hidden}
 .dock .lz,.dock .rim{display:none}
 .dock>.when,.dock>.btn{position:relative;z-index:2}
-.dock.refract{background:rgba(16,11,9,.06);border-color:transparent;box-shadow:0 8px 24px rgba(0,0,0,.3);padding-left:26px;--lz-bv:.3;--lz-bh:.5;--lz-k:1.8;--lz-mag:.025;--lz-disp:.012}
+.dock.refract{background:rgba(16,11,9,.06);border-color:transparent;box-shadow:0 8px 24px rgba(0,0,0,.3);--lz-bv:.3;--lz-bh:.5;--lz-k:1.8;--lz-mag:.025;--lz-disp:.012}
 .dock.refract .lz{display:block;position:absolute;inset:0;border-radius:inherit;overflow:hidden;overflow:clip;pointer-events:none;-webkit-user-select:none;user-select:none;filter:url(#wuw-lens);clip-path:inset(0 round 999px)}
 .dock.refract.lite .lz{filter:url(#wuw-lens-lite)}
 .dock .lz .mr{position:absolute;left:0;top:0}
