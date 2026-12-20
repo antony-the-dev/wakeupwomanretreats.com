@@ -2,7 +2,7 @@
 <html lang="uk" data-hero="5">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-K9jfXFvXMfUyx44nWLusDsCzj2ZojuA1l34Fp3lU+6c='; style-src 'sha256-ZYNJoVe5KzGD7bUKe+/F0Ni+mEWjkg99um+2asrArOs='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-VVQCn1pRslv/fS2s2lT8GNiFRltU8Qg4p0mTcundeEg='; style-src 'sha256-ZYNJoVe5KzGD7bUKe+/F0Ni+mEWjkg99um+2asrArOs='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -903,10 +903,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
       <form method="post" novalidate data-form>
         <div class="f"><label for="n">Імʼя</label><input class="in" id="n" name="name" autocomplete="given-name" autocapitalize="words" maxlength="80" required aria-describedby="e-name"><p class="err" id="e-name" aria-live="polite"></p></div>
         <div class="f"><label for="c">Telegram або телефон</label><input class="in" id="c" name="contact" autocomplete="tel" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="80" placeholder="@nik або +380…" required aria-describedby="e-contact"><p class="err" id="e-contact" aria-live="polite"></p></div>
-        <div class="f"><label for="k">Країна, де&nbsp;ви зараз живете</label><input class="in" id="k" name="country" autocomplete="country-name" maxlength="60" placeholder="Наприклад, Україна" required aria-describedby="e-country"><p class="err" id="e-country" aria-live="polite"></p></div>
-        <fieldset class="f"><legend>Коли хочете поїхати</legend><div class="seg"><label><input type="radio" name="when" value="jan" checked>15–22&nbsp;січня 2027</label><label><input type="radio" name="when" value="feb">Лютий 2027&nbsp;— дати уточнимо</label></div></fieldset>
         <fieldset class="f duo-f"><legend>З&nbsp;ким їдете <span class="opt">(необовʼязково)</span></legend><label class="chk duo-c"><input type="checkbox" name="duo" value="yes"><span>Удвох&nbsp;— з&nbsp;подругою, сестрою чи&nbsp;мамою</span></label></fieldset>
-        <div class="f"><label for="w">Що вас кличе? <span class="opt">(необовʼязково)</span></label><textarea class="in" id="w" name="why" rows="3" maxlength="1000"></textarea></div>
         <div class="vh" aria-hidden="true"><label>Не&nbsp;заповнюйте це поле <input name="hp" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore></label></div>
         <label class="chk"><input type="checkbox" name="consent" value="yes" required aria-describedby="e-consent"><span>Погоджуюся на&nbsp;обробку моїх даних, щоб отримати відповідь на&nbsp;заявку,&nbsp;— згідно з <a href="privacy/" target="_blank" rel="noopener">політикою конфіденційності</a></span></label>
         <p class="err" id="e-consent" aria-live="polite"></p>
@@ -1135,9 +1132,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   try { if (Date.now() - +localStorage.getItem('wuw-applied') < 864e5) showDone(false); } catch (e) {}
   const mark = el => el.classList.toggle('has', !!el.value.trim());
   form.querySelectorAll('.in').forEach(el => { mark(el); el.addEventListener('input', () => mark(el)); el.addEventListener('change', () => mark(el)); });
-  const ta = form.elements.why; ta.rows = 1;
-  ta.addEventListener('input', () => { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 1 + 'px'; });
-  const MSG = { name: 'Напишіть, як до вас звертатися.', contact: 'Залиште Telegram (@нік) або номер телефону.', country: 'Вкажіть країну, де ви зараз живете.', consent: 'Поставте позначку: без згоди ми не можемо прийняти заявку.' };
+  const MSG = { name: 'Напишіть, як до вас звертатися.', contact: 'Залиште Telegram (@нік) або номер телефону.', consent: 'Поставте позначку: без згоди ми не можемо прийняти заявку.' };
   const req = Object.keys(MSG).map(n => form.elements[n]);
   const check = el => { const ok = el.type === 'checkbox' ? el.checked : el.name === 'contact' ? el.value.replace(/[^\p{L}\p{N}]/gu, '').length >= 4 : !!el.value.trim();    document.getElementById('e-' + el.name).textContent = ok ? '' : MSG[el.name]; if (ok) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true'); return ok; };
   req.forEach(el => el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', () => { if (el.hasAttribute('aria-invalid')) check(el); }));
