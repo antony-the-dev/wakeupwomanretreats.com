@@ -2,7 +2,7 @@
 <html lang="en-GB" data-hero="5" data-lens="d">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-IN8ikqTBOs9EDak48YH809Bz75Evkm/YmY4Nit7sZvE=' 'sha256-ti8BuEw4VH/sghufw/uKjpV8p98RhAuODtJfW/WZaAg=' 'sha256-rOI6cV7pI2OxQVUZ3zAURy2fC3Zk+kN8X4+phJDYJLo='; style-src 'sha256-lcBetb6nwuyM4iPEGGrYit+gVXL80xBZ61ukH8U5Jfg='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-IN8ikqTBOs9EDak48YH809Bz75Evkm/YmY4Nit7sZvE=' 'sha256-ti8BuEw4VH/sghufw/uKjpV8p98RhAuODtJfW/WZaAg=' 'sha256-DalsFKeTRz4SLtOn5s2DvMvb9kyWyX3+53hXr6npFaM='; style-src 'sha256-3wgdyuvwpLGQrd/rQUdpK5gm9V0LIL6r17BqNXHOEZ4='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -741,22 +741,17 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
 .lensdefs{position:absolute;width:0;height:0;overflow:hidden}
 .dock .lz,.dock .rim{display:none}
 .dock>.when,.dock>.btn{position:relative;z-index:2}
-.dock.refract{background:rgba(16,11,9,.06);border-color:transparent;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.dock.refract{background:rgba(16,11,9,.06);border-color:transparent;box-shadow:0 8px 24px rgba(0,0,0,.3);padding-left:26px;--lz-bv:.3;--lz-bh:.5;--lz-k:1.8;--lz-mag:.025;--lz-disp:.012}
 .dock.refract .lz{display:block;position:absolute;inset:0;border-radius:inherit;overflow:hidden;overflow:clip;pointer-events:none;-webkit-user-select:none;user-select:none;filter:url(#wuw-lens);clip-path:inset(0 round 999px)}
 .dock.refract.lite .lz{filter:url(#wuw-lens-lite)}
 .dock .lz .mr{position:absolute;left:0;top:0}
 .dock .lz *{animation:none!important;transition:none!important}
 .dock .lz main,.dock .lz footer{display:block;margin:0}
-.dock.refract .rim{display:block;position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(16,11,9,.2),rgba(16,11,9,.3));
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.28), inset 0 0 18px rgba(255,255,255,.035)}
-.dock.refract>.when{text-shadow:0 1px 3px rgba(0,0,0,.75),0 0 12px rgba(0,0,0,.45)}
-.dock.refract .rim::before{content:"";position:absolute;left:0;top:0;bottom:0;width:68%;border-radius:inherit;background:linear-gradient(90deg,rgba(16,11,9,.5),rgba(16,11,9,.42) 62%,rgba(16,11,9,0));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask:linear-gradient(90deg,#000 66%,transparent);mask:linear-gradient(90deg,#000 66%,transparent)}
+.dock.refract .rim{display:block;position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(16,11,9,.04),rgba(16,11,9,.10));
+  box-shadow:inset 0 1px 4px rgba(255,255,255,.2), inset 0 -1px 4px rgba(255,255,255,.1)}
+.dock.refract>.when{text-shadow:0 0 2px rgba(10,7,6,.9),0 0 6px rgba(10,7,6,.7),0 0 14px rgba(10,7,6,.45)}
 .dock.refract>.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 2px 10px rgba(0,0,0,.25)}
-.dock.refract>.when small{color:rgba(243,235,225,.84)}
-.dock.refract .rim::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.25px;
-  background:conic-gradient(rgba(255,255,255,.3), rgba(255,255,255,.12) 60deg, rgba(255,255,255,.55) 135deg, rgba(255,255,255,.12) 220deg, rgba(255,255,255,.6) 315deg, rgba(255,255,255,.3));
-  display:none}
-@supports (mask:linear-gradient(#000 0 0) content-box exclude){.dock.refract .rim::after{display:block;mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0)}}
+.dock.refract>.when small{color:rgba(243,235,225,.95)}
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.dock .lz,.dock .rim{display:none!important}}
 </style>
 </head>
@@ -996,8 +991,8 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
 
 <div class="dock" aria-hidden="true"><i class="lz" aria-hidden="true"><i class="mr"></i></i><i class="rim" aria-hidden="true"></i><span class="when"><small>15–22&nbsp;January 2027</small><b>$2,990</b></span><a class="btn sm" href="#zayavka" tabindex="-1">Apply</a></div>
 <svg class="lensdefs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
-<filter id="wuw-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feGaussianBlur in="SourceGraphic" stdDeviation="1" result="sb"/><feDisplacementMap class="dR" in="sb" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dr"/><feColorMatrix in="dr" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feDisplacementMap class="dG" in="sb" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dg"/><feColorMatrix in="dg" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g"/><feDisplacementMap class="dB" in="sb" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="db"/><feColorMatrix in="db" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b"/><feBlend in="r" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b" mode="screen"/></filter>
-<filter id="wuw-lens-lite" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feGaussianBlur in="SourceGraphic" stdDeviation="1" result="sb"/><feDisplacementMap class="dG" in="sb" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="wuw-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feDisplacementMap class="dR" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dr"/><feColorMatrix in="dr" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feDisplacementMap class="dG" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dg"/><feColorMatrix in="dg" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g"/><feDisplacementMap class="dB" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="db"/><feColorMatrix in="db" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b"/><feBlend in="r" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b" mode="screen" result="lens"/><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="bl"/><feComponentTransfer in="bl" result="bld"><feFuncR type="linear" slope=".5"/><feFuncG type="linear" slope=".5"/><feFuncB type="linear" slope=".5"/></feComponentTransfer><feColorMatrix in="map" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 1 0 0" result="m"/><feComposite in="bld" in2="m" operator="in" result="tb"/><feComposite in="lens" in2="m" operator="out" result="lo"/><feMerge><feMergeNode in="lo"/><feMergeNode in="tb"/></feMerge></filter>
+<filter id="wuw-lens-lite" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feDisplacementMap class="dG" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="lens"/><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="bl"/><feComponentTransfer in="bl" result="bld"><feFuncR type="linear" slope=".5"/><feFuncG type="linear" slope=".5"/><feFuncB type="linear" slope=".5"/></feComponentTransfer><feColorMatrix in="map" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 1 0 0" result="m"/><feComposite in="bld" in2="m" operator="in" result="tb"/><feComposite in="lens" in2="m" operator="out" result="lo"/><feMerge><feMergeNode in="lo"/><feMergeNode in="tb"/></feMerge></filter>
 </defs></svg>
 
 <script>
@@ -1652,11 +1647,15 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
     if (!W || !H) return false;
     if (W === mapW && H === mapH) return true;
     mapW = W; mapH = H;
-    const R = H / 2, B = Math.min(H * .28, 18), K = B * 1.35, MAG = .02;
+    const cs = getComputedStyle(dock), num = (v, d) => parseFloat(cs.getPropertyValue(v)) || d;
+    const R = H / 2, Bv = H * num('--lz-bv', .28), Bh = H * num('--lz-bh', .28), KF = num('--lz-k', 1.35), MAG = num('--lz-mag', .02), K = Math.max(Bv, Bh) * KF;
     const S = Math.ceil(2 * (K + MAG * W / 2) + 4);
     const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const ctx = cv.getContext('2d'), img = ctx.createImageData(W, H), px8 = img.data;
     const norm = Math.tan(Math.asin(.97) - Math.asin(.97 / 1.5));
+    const wr = dock.querySelector('.when').getBoundingClientRect(), dr = dock.getBoundingClientRect();
+    const tL = wr.left - dr.left - dock.clientLeft - 4, tR = wr.right - dr.left - dock.clientLeft + 10;
+    const ss = (a, b, v) => { const q = Math.min(1, Math.max(0, (v - a) / (b - a))); return q * q * (3 - 2 * q); };
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const px = x + .5 - W / 2, py = y + .5 - H / 2;
       const qx = Math.abs(px) - (W / 2 - R), qy = Math.abs(py) - (H / 2 - R);
@@ -1665,17 +1664,18 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
       let nx, ny;
       if (qx > 0 && qy > 0) { nx = ox / ol * Math.sign(px); ny = oy / ol * Math.sign(py); }
       else if (qx > qy) { nx = Math.sign(px); ny = 0; } else { nx = 0; ny = Math.sign(py); }
-      const t = Math.min(1, Math.max(0, 1 + sdf / B)), sn = .97 * t * t;
+      const B = Bv + (Bh - Bv) * Math.abs(nx), Kb = B * KF, t = Math.min(1, Math.max(0, 1 + sdf / B)), sn = .97 * t * t;
       const D = Math.tan(Math.asin(sn) - Math.asin(sn / 1.5)) / norm;
-      const dx = -nx * K * D - px * MAG, dy = -ny * K * D - py * MAG, k = (y * W + x) * 4;
-      px8[k] = 128 + dx / S * 255; px8[k + 1] = 128 + dy / S * 255; px8[k + 2] = 128; px8[k + 3] = 255;
+      const dx = -nx * Kb * D - px * MAG, dy = -ny * Kb * D - py * MAG, k = (y * W + x) * 4;
+      px8[k] = 128 + dx / S * 255; px8[k + 1] = 128 + dy / S * 255; px8[k + 2] = 255 * ss(tL - 2, tL + 8, x) * (1 - ss(tR, tR + 18, x)); px8[k + 3] = 255;
     }
     ctx.putImageData(img, 0, 0);
     const url = cv.toDataURL();
     maps.forEach(n => { n.setAttribute('href', url); n.setAttribute('width', W); n.setAttribute('height', H); });
-    document.querySelectorAll('.lensdefs .dR').forEach(n => n.setAttribute('scale', S * 1.06));
+    const sp = num('--lz-disp', .06);
+    document.querySelectorAll('.lensdefs .dR').forEach(n => n.setAttribute('scale', S * (1 + sp)));
     document.querySelectorAll('.lensdefs .dG').forEach(n => n.setAttribute('scale', S));
-    document.querySelectorAll('.lensdefs .dB').forEach(n => n.setAttribute('scale', S * .94));
+    document.querySelectorAll('.lensdefs .dB').forEach(n => n.setAttribute('scale', S * (1 - sp)));
     if (on) { lz.style.filter = 'none'; requestAnimationFrame(() => lz.style.removeProperty('filter')); }
     return true;
   };
@@ -1684,11 +1684,13 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
     raf = 0; if (!on) return;
     if (dirty) build();
     const f = main.getBoundingClientRect(), pl = dock.getBoundingClientRect();
-    const tr = getComputedStyle(dock).transform, ty = tr && tr !== 'none' ? new DOMMatrixReadOnly(tr).m42 : 0;
     const r = v => Math.round(v * dpr) / dpr;
-    mirror.style.transform = 'translate(' + r(f.left - pl.left - dock.clientLeft) + 'px,' + r(f.top - (pl.top - ty) - dock.clientTop) + 'px)';
+    mirror.style.transform = 'translate(' + r(f.left - pl.left - dock.clientLeft) + 'px,' + r(f.top - pl.top - dock.clientTop) + 'px)';
   };
   const kick = () => { if (on && !raf) raf = requestAnimationFrame(sync); };
+  let until = 0;
+  const follow = () => { const go = performance.now() < until; sync(); if (go) requestAnimationFrame(follow); };
+  const moving = () => { const was = performance.now() < until; until = performance.now() + 700; if (!was) requestAnimationFrame(follow); };
   const setMode = m => {
     mode = m; on = m === 'full' || m === 'lite';
     dock.classList.toggle('refract', on); dock.classList.toggle('lite', m === 'lite');
@@ -1706,7 +1708,7 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
     let w = innerWidth, rz = 0;
     addEventListener('resize', () => { kick(); clearTimeout(rz); rz = setTimeout(() => { dpr = devicePixelRatio || 1; if (innerWidth !== w) { w = innerWidth; dirty = true; kick(); } }, 150); });
     if (window.ResizeObserver) new ResizeObserver(() => { if (on && buildMap()) kick(); }).observe(dock);
-    new MutationObserver(kick).observe(dock, { attributes: true, attributeFilter: ['class'] });
+    new MutationObserver(moving).observe(dock, { attributes: true, attributeFilter: ['class'] });
     if (window.ResizeObserver) new ResizeObserver(() => requestAnimationFrame(() => { const c = mirror.firstElementChild; if (on && c && c.offsetHeight !== main.offsetHeight) { dirty = true; clearTimeout(mo); mo = setTimeout(kick, 120); } })).observe(main);
     dock.addEventListener('transitionend', kick);
 
