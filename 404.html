@@ -8,9 +8,11 @@
 <meta name="theme-color" content="#0B0807">
 <link rel="icon" href="/a/favicon.svg" type="image/svg+xml">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0B0807;color:#F3EBE1;font:400 18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px}
-h1{font-size:clamp(30px,6vw,52px);line-height:1.1;letter-spacing:-.03em;margin:0 0 14px}
-p{color:#B8AA9A;margin:0 0 32px}
+@font-face{font-family:Onest;font-weight:400 600;font-display:swap;src:url(/a/onest-cyr.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
+@font-face{font-family:Onest;font-weight:400 600;font-display:swap;src:url(/a/onest-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+02BC,U+2000-206F}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0B0807;color:#F3EBE1;font:400 18px/1.6 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px}
+h1{font-weight:600;font-size:clamp(34px,5.2vw,56px);line-height:1.05;letter-spacing:-.035em;margin:0 0 14px;text-wrap:balance}
+p{color:#B8AA9A;margin:0 0 32px;text-wrap:balance}
 a{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;border-radius:999px;border:1px solid rgba(243,235,225,.5);color:inherit;text-decoration:none;font-weight:600}
 a:focus-visible{outline:2px solid #E3A15E;outline-offset:3px}
 .en{margin:36px 0 0;font-size:16px}

@@ -2,7 +2,7 @@
 <html lang="uk" data-hero="5" data-lens="d">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-AypiZdBEaigvF0pNyqu0u1UxmRVyuRH2jQxmj+EGRl0=' 'sha256-ti8BuEw4VH/sghufw/uKjpV8p98RhAuODtJfW/WZaAg=' 'sha256-DalsFKeTRz4SLtOn5s2DvMvb9kyWyX3+53hXr6npFaM='; style-src 'sha256-jbUPNDZew7tb1WX3ffNZLNyEtrYjeG7wXZP0z03Nr/U='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-J0nvGOpPrW2LSYlU9VJu9yHR3uMAescXNDjZ1f8q/Dc=' 'sha256-b8wQJij3xHfeVNNvLEXncPy/HMdFxr5xk26H9AInRCo=' 'sha256-gSwO65QnQhfxYqWJ0PiMGNwRWZZDmNTlN7yEPvBNV1k=' 'sha256-GBNw1ZilqP1jr8C3ii/GFwIxpyWWm4ItgkMpA6lYePM=' 'sha256-Q0hSH2eW2uBA9G9ONuoC/tN8DKtUQgARzWnhmav4fxI=' 'sha256-SHKoHsETyeXOK49aF1et1vAM1ahTTB07eOStvIQ6FOk='; style-src 'sha256-vxbX5+Y9aD4Ce00U2C63M0ROe5JB6a9YAQAYhSijUkg='; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://wuw-forms.wakeupwoman.workers.dev; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="max-image-preview:large">
@@ -109,7 +109,7 @@ img,video,svg,canvas{display:block}
 .top:not(.solid) .btn.sm{opacity:0;visibility:hidden}
 @property --r{syntax:"<length>";inherits:true;initial-value:0px}
 .lum{position:absolute;left:var(--pad);right:var(--pad);bottom:-13px;height:26px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent;
-  opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility 0s .6s;--v:.5;--l:0px;color:rgba(243,235,225,.42)}
+  opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility 0s .6s;--v:.5;--l:0px;--r:0px;color:rgba(243,235,225,.42)}
 .lum .sun{position:absolute;right:-2px;top:50%;width:20px;height:20px;overflow:visible;transform:translateY(-50%) scale(var(--sz,1));opacity:0;transition:opacity .3s}
 .lum.on .sun{opacity:1}
 .lum .sun circle{opacity:var(--core,.75)}
@@ -253,6 +253,8 @@ html.moved .h5 .more{opacity:0;transition-delay:0s;transition-duration:.4s;point
 .who .lead.b{grid-column:1/7;margin-top:clamp(24px,3vw,36px)}
 .window{min-height:calc(var(--svh,1vh)*64);display:grid;align-items:center;padding:var(--sec) 0}
 .window blockquote{font:var(--t-h3);font-weight:var(--w-med);letter-spacing:var(--t-h3-ls);max-width:33ch;text-wrap:balance}
+.window>.wrap{width:100%}
+@media (min-width:901px){.window blockquote{max-width:36ch}}
 .window blockquote .dim{opacity:.72}
 .window cite{display:block;margin-top:28px;font-style:normal;color:var(--ink)}
 .hin{display:contents}
@@ -282,7 +284,7 @@ html.moved .h5 .more{opacity:0;transition-delay:0s;transition-duration:.4s;point
 .prog .h2{grid-column:1/7}
 .prog .lead{grid-column:7/13;align-self:end}
 .p1{display:contents}
-.days-h{grid-column:1/-1;margin:clamp(56px,7vw,96px) 0 14px}
+.days-h{grid-column:1/-1;margin:clamp(56px,7vw,96px) 0 14px;font:var(--t-h3);letter-spacing:var(--t-h3-ls)}
 .days{grid-column:1/-1;border-top:1px solid var(--line-2)}
 .day{display:grid;grid-template-columns:minmax(96px,1fr) minmax(0,2fr) minmax(0,3fr);gap:6px clamp(16px,2.4vw,32px);align-items:baseline;padding:22px 12px;border-bottom:1px solid var(--line);transition:background .35s var(--ease)}
 @media (hover:hover){.day:hover{background:rgba(243,235,225,.035)}}
@@ -318,7 +320,7 @@ html.moved .h5 .more{opacity:0;transition-delay:0s;transition-duration:.4s;point
 .f>.chk.duo-c{margin:0;min-height:0;padding-block:10px;align-items:flex-start;font:var(--t-body);letter-spacing:0;text-transform:none;color:var(--ink-1)}
 .f>.chk.duo-c:has(:checked){color:var(--ink)}
 .inc{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-@media (min-width:1200px){.inc{grid-template-columns:minmax(0,1fr) fit-content(50%)}}
+@media (min-width:1200px){.inc{column-gap:16px;grid-template-columns:minmax(0,1fr) fit-content(60%)}}
 .inc h3,.steps h3{color:var(--ink-2);margin-bottom:14px}
 .inc li{display:flex;align-items:baseline;column-gap:12px;padding:11px 0;border-top:1px solid var(--line)}
 .inc li::before{content:"";flex:none;width:4px;height:4px;border-radius:50%;background:var(--ember);transform:translateY(-2.5px)}
@@ -338,7 +340,7 @@ html.moved .h5 .more{opacity:0;transition-delay:0s;transition-duration:.4s;point
 .faq .h2{grid-column:1/7}
 .faq .list{grid-column:7/13;border-top:1px solid var(--line-2)}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:64px;padding:18px 4px;font:var(--t-h4);letter-spacing:var(--t-h4-ls);text-wrap:balance}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;min-height:64px;padding:18px 0;font:var(--t-h4);letter-spacing:var(--t-h4-ls);text-wrap:balance}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary i,.refund summary i{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);transition:transform .3s var(--ease),background .3s,border-color .3s}
 .faq summary i::before,.faq summary i::after,.refund summary i::before,.refund summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
@@ -350,7 +352,7 @@ html.moved .h5 .more{opacity:0;transition-delay:0s;transition-duration:.4s;point
 .faq details[open] summary:active i,.refund[open] summary:active i{transform:rotate(180deg) scale(.92)}
 @media (prefers-reduced-motion:reduce){.faq summary:active i,.refund summary:active i{transform:none}
 .faq details[open] summary:active i,.refund[open] summary:active i{transform:rotate(180deg)}}
-.faq .a{padding:0 60px 24px 4px;color:var(--ink-1);max-width:40em}
+.faq .a{padding:0 60px 24px 0;color:var(--ink-1);max-width:40em}
 .faq details::details-content{height:0;overflow:clip;transition:height .3s var(--ease),content-visibility .3s allow-discrete}
 .faq details[open]::details-content{height:auto}
 @media (hover:hover){.faq summary:hover{color:#fff}}
@@ -383,7 +385,7 @@ textarea.in{min-height:96px;resize:vertical}
 .chk input{width:20px;height:20px;accent-color:var(--ember);margin:0}
 .card .btn{width:100%}
 .sent:empty{display:none}
-.sent{margin-top:18px;padding:16px 18px;border-radius:var(--r);border:1px solid var(--line-2);color:var(--ink-1)}
+.sent{scroll-margin-bottom:24px;margin-top:18px;padding:16px 18px;border-radius:var(--r);border:1px solid var(--line-2);color:var(--ink-1)}
 .foot{padding:clamp(88px,9vw,140px) 0 calc(120px + env(safe-area-inset-bottom));background:linear-gradient(rgba(11,8,7,0),rgba(11,8,7,.9) 45%,var(--night))}
 .foot .grid{row-gap:24px;align-items:end}
 .foot .mark{grid-column:1/5}
@@ -425,6 +427,7 @@ textarea.in{min-height:96px;resize:vertical}
 .h5 .pin{position:relative;height:auto;min-height:calc(var(--svh,1vh)*100);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:110px var(--pad) 64px}
 .h5 .w,.h5 .intro,.h5 .big{position:static;inset:auto;transform:none;opacity:1;visibility:visible;padding:0}
 .h5 .w{display:block}
+[data-lens] .h5 .w1,[data-lens] .h5 .w2{transform:none}
 .h5 .big .acts,.h5 .big .pr,.h5 .big .sub span,.h5 .big .fx{opacity:1;transform:none}
 .h5 .hint,[data-hero="5"] .fire .vig{display:none}
 [data-hero="5"] .fire::after{opacity:1}
@@ -457,7 +460,7 @@ button.skip{border:0;font:inherit;cursor:pointer}
 .err{color:var(--ember)}
 .chk+.err{margin:-18px 0 22px 32px}
 .in[aria-invalid="true"]{border-color:var(--ember)}
-.done{display:grid;gap:14px;color:var(--ink-1);scroll-margin-top:calc(92px + env(safe-area-inset-top))}
+.done{display:grid;gap:14px;color:var(--ink-1);scroll-margin-top:calc(114px + env(safe-area-inset-top))}
 .done:focus{outline:none}
 .done .h2{margin:0}
 .done.rise{animation:rise .6s var(--ease) both}
@@ -484,6 +487,7 @@ button.skip{border:0;font:inherit;cursor:pointer}
 .h5 .pin{position:relative;height:auto;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:110px var(--pad) 64px}
 .h5 .w,.h5 .intro,.h5 .big{position:static;inset:auto;transform:none;opacity:1;visibility:visible!important;padding:0}
 .h5 .w{display:block}
+[data-lens] .h5 .w1,[data-lens] .h5 .w2{transform:none}
 .h5 .big .acts,.h5 .big .pr,.h5 .big .sub span,.h5 .big .fx{opacity:1;transform:none}
 .h5 .hint,[data-hero="5"] .fire .vig{display:none}
 [data-hero="5"] .fire::after{opacity:1}
@@ -502,7 +506,7 @@ button.skip{border:0;font:inherit;cursor:pointer}
 .h5 .facts{justify-content:center}
 @media (max-width:900px) and (min-height:481px){html.dock-early .h5 .intro{padding-bottom:calc(var(--dock-h,62px) + 18px)}
 html.dock-early .h5 .hint{display:none}}
-@media (max-width:900px) and (min-height:481px) and (max-height:640px){html.dock-early .h5 .facts{display:none}}
+@media (max-width:900px) and (min-height:481px) and (max-height:640px){html.dock-early .h5 .intro .facts{display:none}}
 @media (min-width:901px){.trio{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:clamp(24px,3vw,48px)}
 .trio .pre{flex:0 0 100%}
 .foot{padding-top:clamp(64px,6vw,96px)}
@@ -592,7 +596,7 @@ textarea.in{display:block;min-height:48px;resize:none;overflow:hidden}
 .chk input:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
 .chk+.err{margin:-20px 0 24px 34px}
 @media (forced-colors:active){.seg input,.chk input{-webkit-appearance:auto;appearance:auto;background:none}}
-.sent{margin-top:20px;padding:16px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;font:var(--t-small);color:var(--ink)}
+.sent{scroll-margin-bottom:24px;margin-top:20px;padding:16px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;font:var(--t-small);color:var(--ink)}
 @media (prefers-contrast:more){.card{--hair:rgba(243,235,225,.9)}
 .f>label,.f>legend,.f small,.seg label,.chk{color:var(--ink)}
 .seg input,.chk input{border-color:var(--ink)}}
@@ -754,6 +758,13 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
 .dock.refract>.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 2px 10px rgba(0,0,0,.25)}
 .dock.refract>.when small{color:rgba(243,235,225,.95)}
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.dock .lz,.dock .rim{display:none!important}}
+@media (min-width:600px) and (max-width:900px){.hosts .h2,.hosts .lead,.prog .h2,.prog .lead{grid-column:1/-1}
+.hosts .lead{margin:28px 0 48px}}
+.place .pt,.place .ps{text-shadow:0 1px 2px rgba(11,8,7,.75),0 0 10px rgba(11,8,7,.6),0 0 24px rgba(11,8,7,.5)}
+.hotel .hp figcaption{text-shadow:0 1px 2px rgba(0,0,0,.8),0 0 12px rgba(0,0,0,.65)}
+.top:not(.solid) .lang{opacity:1}
+#s8:focus{outline:none}
+.h5 .intro.tight>*{display:none}
 </style>
 </head>
 <body id="top">
@@ -781,7 +792,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   <a class="mark" href="#top" lang="en" aria-label="Wake Up Woman — на початок">WAKE UP WOMAN</a>
   <div class="right">
     <a class="btn sm" href="#zayavka">Залишити заявку</a>
-    <a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <a class="lang" href="en/" hreflang="en" lang="en" aria-label="EN — English version">EN</a>
   </div>
   <div class="lum" role="slider" tabindex="0" aria-label="Яскравість фону" aria-valuemin="1" aria-valuemax="3" aria-valuenow="2"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#F3EBE1"/><path d="" stroke="rgba(243,235,225,.42)" stroke-width="2" stroke-linecap="round"/></svg><i></i></div>
 </header>
@@ -791,7 +802,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
     <h1 id="t5"><span class="w w1" lang="en">WAKE UP</span> <span class="w w2" lang="en">WOMAN</span><span class="vh">&nbsp;— жіночий ретрит на&nbsp;Шрі-Ланці</span></h1>
     <div class="intro"><p class="eyebrow" aria-hidden="true">Жіночий ретрит на&nbsp;Шрі-Ланці</p><p class="facts"><span>15–22&nbsp;січня 2027</span><span>Тальпе</span></p><span class="hint" aria-hidden="true"></span></div>
     <p class="vh">Тиждень бути собою. Без пояснень. Без масок. Без ролей.</p>
-    <div class="big"><p class="pr" aria-hidden="true">Тиждень бути собою.</p><p class="sub" aria-hidden="true"><span>Без пояснень.</span><span>Без масок.</span><span>Без ролей.</span></p><p class="facts fx" aria-hidden="true"><span>Жіночий ретрит на&nbsp;Шрі-Ланці</span><span>15–22&nbsp;січня</span><span>$2&nbsp;990</span></p><div class="acts"><a class="btn" href="#zayavka">Залишити заявку</a></div><a class="more" href="#mesto" aria-label="Гортати далі"><span class="mt" aria-hidden="true">Гортайте</span><i></i></a></div>
+    <div class="big"><p class="pr" aria-hidden="true">Тиждень бути собою.</p><p class="sub" aria-hidden="true"><span>Без пояснень.</span><span>Без масок.</span><span>Без ролей.</span></p><p class="facts fx" aria-hidden="true"><span>Жіночий ретрит на&nbsp;Шрі-Ланці</span><span>15–22&nbsp;січня</span><span>$2&nbsp;990</span></p><div class="acts"><a class="btn" href="#zayavka">Залишити заявку</a></div><a class="more" href="#mesto" aria-label="Гортайте далі"><span class="mt" aria-hidden="true">Гортайте</span><i></i></a></div>
   </div>
 </section>
 
@@ -871,7 +882,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   <div class="wrap grid">
     <div class="p1">
     <h2 class="h2" id="s5" data-r>Програма</h2>
-    <p class="lead" data-r>Ритм дня й&nbsp;теми днів&nbsp;— нижче, а&nbsp;практики в&nbsp;них добираємо за&nbsp;вашим запитом і&nbsp;станом. Не&nbsp;вас підлаштовуємо під програму, а&nbsp;програму&nbsp;— під вас.</p>
+    <p class="lead" data-r>Ритм дня й&nbsp;теми днів&nbsp;— нижче, а&nbsp;практики в&nbsp;них добираємо за&nbsp;вашим запитом і&nbsp;станом. Не&nbsp;вас підлаштовуємо під програму, а&nbsp;програму&nbsp;—&nbsp;під&nbsp;вас.</p>
     </div>
     <h3 class="days-h" data-r>Ритм дня</h3>
     <ul class="days rh" data-r>
@@ -967,7 +978,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
         <p class="sent" role="alert"></p>
       </form>
       <div class="done" hidden tabindex="-1">
-        <h2 class="h2">Дякуємо. Заявку отримали</h2>
+        <h2 class="h2">Дякуємо. Заявку&nbsp;отримали</h2>
         <p>Напишемо вам протягом&nbsp;дня&nbsp;— у&nbsp;Telegram або за&nbsp;номером, який ви залишили.</p>
         <p>Це ще не&nbsp;бронювання: місце закріплює передоплата $1&nbsp;500 (або одразу вся сума). Реквізити надішлемо особисто.</p>
         <p class="tgq">Не&nbsp;хочеться чекати? Напишіть першою.</p>
@@ -990,7 +1001,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   </div>
 </footer>
 
-<div class="dock" aria-hidden="true"><i class="lz" aria-hidden="true"><i class="mr"></i></i><i class="rim" aria-hidden="true"></i><span class="when"><small>15–22&nbsp;січня 2027</small><b>$2&nbsp;990</b></span><a class="btn sm" href="#zayavka" tabindex="-1">Залишити заявку</a></div>
+<div class="dock" aria-hidden="true"><i class="lz" aria-hidden="true"><i class="mr"></i></i><i class="rim" aria-hidden="true"></i><span class="when"><small>15–&#8288;22&nbsp;січня 2027</small><b>$2&nbsp;990</b></span><a class="btn sm" href="#zayavka" tabindex="-1">Залишити заявку</a></div>
 <svg class="lensdefs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
 <filter id="wuw-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feDisplacementMap class="dR" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dr"/><feColorMatrix in="dr" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feDisplacementMap class="dG" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="dg"/><feColorMatrix in="dg" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g"/><feDisplacementMap class="dB" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="db"/><feColorMatrix in="db" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b"/><feBlend in="r" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b" mode="screen" result="lens"/><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="bl"/><feComponentTransfer in="bl" result="bld"><feFuncR type="linear" slope=".5"/><feFuncG type="linear" slope=".5"/><feFuncB type="linear" slope=".5"/></feComponentTransfer><feColorMatrix in="map" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 1 0 0" result="m"/><feComposite in="bld" in2="m" operator="in" result="tb"/><feComposite in="lens" in2="m" operator="out" result="lo"/><feMerge><feMergeNode in="lo"/><feMergeNode in="tb"/></feMerge></filter>
 <filter id="wuw-lens-lite" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage class="map" href="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/><feDisplacementMap class="dG" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" result="lens"/><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="bl"/><feComponentTransfer in="bl" result="bld"><feFuncR type="linear" slope=".5"/><feFuncG type="linear" slope=".5"/><feFuncB type="linear" slope=".5"/></feComponentTransfer><feColorMatrix in="map" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 1 0 0" result="m"/><feComposite in="bld" in2="m" operator="in" result="tb"/><feComposite in="lens" in2="m" operator="out" result="lo"/><feMerge><feMergeNode in="lo"/><feMergeNode in="tb"/></feMerge></filter>
@@ -1007,7 +1018,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
 
   const secs = () => [...document.querySelectorAll('#main > section.sec, #main > section.window')];
   const savePos = () => {
-    const y = scrollY, list = secs(); let pos = { i: -1, y };
+    const y = scrollY, list = secs(); let pos = { i: -1, y: heroReady ? y : 0 };
     list.forEach((el, i) => { const top = el.getBoundingClientRect().top + y; if (top <= y + innerHeight * .3) pos = { i, r: (y - top) / el.offsetHeight }; });
     try { sessionStorage.setItem('wuw-pos', JSON.stringify(pos)); } catch (e) {}
   };
@@ -1041,7 +1052,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   video.addEventListener('webkitbeginfullscreen', () => { try { video.webkitExitFullscreen(); } catch (e) {} setTimeout(() => { try { video.webkitExitFullscreen(); } catch (e) {} }, 400); setV(true); still(); });
   video.addEventListener('error', still);
   addEventListener('pageshow', e => { if (e.persisted) resume(); });
-  if (reduce || lite) { setV(true); still(); }
+  if (reduce || lite) { setV(true); still(); resume = () => { if (!stopped && !hush && !document.hidden) video.play().catch(() => {}); }; }
   else {
     const play = () => { if (document.hidden || stopped || hush) { video.pause(); return; } video.play().catch(() => { still(); addEventListener('pointerup', play, { once: true }); }); };
     document.addEventListener('visibilitychange', play); play(); resume = play;
@@ -1145,6 +1156,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
     let y = 0; for (let el = applyCard; el; el = el.offsetParent) y += el.offsetTop;
     scrollTo({ top: y - top.offsetHeight - 14, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
     history.replaceState(null, '', '#zayavka');
+    const h8 = document.getElementById('s8'); h8.tabIndex = -1; h8.focus({ preventScroll: true });
   });
 
   document.addEventListener('click', e => {
@@ -1164,7 +1176,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
     if (show === dockShown) return; dockShown = show;
     dock.classList.toggle('show', show);
     dock.setAttribute('aria-hidden', show ? 'false' : 'true');
-    dock.querySelector('a').tabIndex = show ? 0 : -1;
+    dock.querySelector(':scope > .btn').tabIndex = show ? 0 : -1;
   };
 
   const glow = e => {
@@ -1199,10 +1211,10 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
   form.addEventListener('submit', async e => {
     e.preventDefault(); sentEl.textContent = '';
     const bad = req.filter(el => !check(el));
-    if (bad.length) { ping('e', bad.map(el => el.name).join(',')); bad[0].focus(); return; }
+    if (bad.length) { ping('e', bad.map(el => el.name).join(',')); bad[0].focus({ preventScroll: true }); (bad[0].closest('.f, .chk') || bad[0]).scrollIntoView({ block: 'center' }); return; }
 
-    if (form.elements.hp.value) { ping('e', 'hp'); form.elements.hp.value = ''; sentEl.textContent = 'Не вдалося надіслати заявку. Спробуйте ще раз або напишіть нам напряму — ' + IG; return; }
-    if (!ENDPOINT) { sentEl.textContent = 'Не вдалося надіслати заявку. Напишіть нам напряму — ' + IG; return; }
+    if (form.elements.hp.value) { ping('e', 'hp'); form.elements.hp.value = ''; sentEl.textContent = 'Не вдалося надіслати заявку. Спробуйте ще раз або напишіть нам напряму — ' + IG; sentEl.scrollIntoView({ block: 'nearest' }); return; }
+    if (!ENDPOINT) { sentEl.textContent = 'Не вдалося надіслати заявку. Напишіть нам напряму — ' + IG; sentEl.scrollIntoView({ block: 'nearest' }); return; }
     sbtn.disabled = true; sbtn.firstChild.textContent = 'Надсилаємо…';
     try {
       const data = Object.fromEntries(new FormData(form)), q = new URLSearchParams(location.search);
@@ -1218,7 +1230,7 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
       showDone(true);
     } catch (x) {
       sbtn.disabled = false; sbtn.firstChild.textContent = 'Залишити заявку';
-      sentEl.textContent = 'Не вдалося надіслати заявку. Спробуйте ще раз або напишіть нам напряму — ' + IG;
+      sentEl.textContent = 'Не вдалося надіслати заявку. Спробуйте ще раз або напишіть нам напряму — ' + IG; sentEl.scrollIntoView({ block: 'nearest' });
     }
   });
 
@@ -1331,7 +1343,10 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
     const geo = () => {
 
       const vw = innerWidth, vh = pin.offsetHeight || innerHeight, span = Math.max(1, heroEl.offsetHeight - vh);
-      const r0 = Math.max(48, Math.min(Math.min(vw, vh) * (vw < 700 ? (lensV ? .32 : .34) : .24), vh / 2 - intro.offsetHeight - w2.offsetHeight - 40));
+
+      const free = () => vh / 2 - intro.offsetHeight - w2.offsetHeight - 40;
+      intro.classList.remove('tight'); if (free() < 48) intro.classList.add('tight');
+      const r0 = Math.max(48, Math.min(Math.min(vw, vh) * (vw < 700 ? (lensV ? .32 : .34) : .24), free()));
       const r1 = Math.hypot(vw / 2, Math.max(vh, fire.clientHeight) - vh / 2) + 24;
       const s0 = Math.min(1, Math.max(vw / vh > .7 ? .42 : .84, 1.15 * r0 / (vw / 2)));
       const room = Math.max(40, vh / 2 - r0 - 10 - w1.offsetHeight - bar.offsetHeight + 8);
@@ -1475,9 +1490,10 @@ main>.window.window.place{min-height:max(calc(var(--svh,1vh)*62),380px)}
       dockEarly = true; d.classList.add('dock-early'); dockFit(); addEventListener('resize', dockFit); tick();
       if (document.fonts) document.fonts.ready.then(() => { if (d.style.getPropertyValue('--dock-h') !== dock.offsetHeight + 'px') { dockFit(); lastP.reset(); ritual(); } });
     }
+    addEventListener('resize', () => { if ((touch && innerWidth === lastW) || playing || !heroReady || cur === null || cur > 1.05) return; G = null; try { scrollTo({ top: yAt(END), behavior: 'instant' }); } catch (e) { scrollTo(0, yAt(END)); } });
     let armed = 0;
     const auto = () => {
-      if (playing || scrollY > heroEl.offsetTop + 4 || location.hash.length > 1) return;
+      if (playing || scrollY >= yAt(END) - 4) return;
       if (document.visibilityState !== 'visible') { document.addEventListener('visibilitychange', () => arm(fromAd ? 800 : 3500), { once: true }); return; }
       if (!inHero()) { if (scrollY < 4) setTimeout(auto, 300); return; }
       fast = fromAd; play(true);
@@ -1562,14 +1578,15 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
     cv.width = cv.height = 1; gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, null); };
 
   const show = () => { if (!has) { cv.style.opacity = 0; return; } if (k > 1.0005) { cv.style.transition = 'none'; cv.style.opacity = (1 - ss(1.45, 1.6, k)).toFixed(3); } else { cv.style.transition = ''; cv.style.opacity = 1; } };
-  const wake = () => { if (!asleep) return; asleep = false; fresh = true; video.requestVideoFrameCallback(onFrame); };
+  const wake = () => { if (!asleep) return; asleep = false; fresh = true; nextFrame(); };
   window.wuwLensK = (x, opened) => { if (dead) return; k = x;
     if (opened || k > 1.6) return sleep();
     wake();
     show(); kick(); };
 
-  const onFrame = () => { if (dead || asleep) return; fresh = true; cancelAnimationFrame(raf); raf = 0; draw(); if (!dead && !asleep) video.requestVideoFrameCallback(onFrame); };
-  video.requestVideoFrameCallback(onFrame);
+  let vf = 0; const nextFrame = () => { if (!vf) vf = video.requestVideoFrameCallback(onFrame); };
+  const onFrame = () => { vf = 0; if (dead || asleep) return; fresh = true; cancelAnimationFrame(raf); raf = 0; draw(); if (!dead && !asleep) nextFrame(); };
+  nextFrame();
   const kick = () => { if (!raf && !dead && !asleep) raf = requestAnimationFrame(draw); };
   const draw = () => {
     raf = 0;
@@ -1613,6 +1630,7 @@ varying vec2 u;uniform sampler2D t;uniform vec4 M;uniform vec2 C;uniform float R
     c.removeAttribute('id'); c.setAttribute('aria-hidden', 'true'); c.inert = true;
     c.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
     c.querySelectorAll('[aria-labelledby]').forEach(n => n.removeAttribute('aria-labelledby'));
+    c.querySelectorAll('label[for]').forEach(n => n.removeAttribute('for'));
     c.querySelectorAll('[name],[autocomplete]').forEach(n => { n.removeAttribute('name'); n.removeAttribute('autocomplete'); });
     const o = src.querySelectorAll(MEDIA);
     c.querySelectorAll(MEDIA).forEach((n, i) => {
